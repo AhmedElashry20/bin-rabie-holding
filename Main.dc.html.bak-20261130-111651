@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بن ربعي القابضة – الصفحة الرئيسية</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#0E131D}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+section[id],div[id],article[id]{scroll-margin-top:96px}
+a{color:#F3F1EC}a:hover{color:#F07A26}
+input,select,textarea,button{font-family:inherit}
+.news-card{transition:transform .18s ease, box-shadow .18s ease}
+.news-card:hover{transform:translateY(-3px); box-shadow:0 14px 34px rgba(20,26,36,.12)}
+.partner-tile{transition:background .18s ease, border-color .18s ease, transform .18s ease}
+.partner-tile:hover{background:#FFFFFF; border-color:#D8C6AF; transform:translateY(-2px)}
+@media (prefers-reduced-motion: reduce){.news-card{transition:none}.news-card:hover{transform:none}.partner-tile{transition:none}.partner-tile:hover{transform:none}}
+@media (max-width: 700px){[style*="grid-column: span"]{grid-column:auto !important}[style*="grid-row: span"]{grid-row:auto !important}}</style>
+</helmet>
+<div dir="rtl" lang="ar" style="width: 100%; background: #0E131D; color: #F3F1EC; font-family: 'IBM Plex Sans Arabic', 'Cairo', system-ui, sans-serif; font-size: 16px; line-height: 1.7">
+
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(14, 19, 29, 0.94); border-bottom: 1px solid #222B3B">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #F3F1EC">
+<span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; border: 1.5px dashed #5A6476; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #A9B1BF">الشعار</span>
+<span style="display: flex; flex-direction: column; line-height: 1.25">
+<span style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 20px">بن ربعي القابضة</span>
+<span lang="en" dir="ltr" style="font-size: 12px; color: {{accent}}; letter-spacing: 0.04em; text-align: right">Bin Rabie Holding</span>
+</span>
+</a>
+<nav aria-label="القائمة الرئيسية" style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px">
+<a href="#about" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">من نحن</a>
+<a href="#companies" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">شركاتنا</a>
+<a href="Invest.dc.html" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">الاستثمار</a>
+<a href="Invest.dc.html#packages" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">الباقات الاستثمارية</a>
+<a href="News.dc.html" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">الأخبار</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 10px">
+<a href="#" lang="en" aria-label="English version" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4458; text-decoration: none; font-weight: 700; font-size: 14px; color: #F3F1EC">EN</a>
+<a href="#contact" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 10px; background: {{accent}}; color: #10141C; text-decoration: none; font-weight: 700; font-size: 15px">تواصل معنا</a>
+</div>
+</div>
+</header>
+
+<section id="top" style="padding: 72px 24px 40px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; border: 1px solid #2A3446; background: #151C29; font-size: 14px; color: #C9CFD9"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: {{accent}}"></span>مجموعة استثمارية قابضة · جدة</span>
+<h1 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(40px, 5.2vw, 72px); line-height: 1.2">نطمح لمستقبل أفضل<br><span style="color: {{accent}}">11 شركة في 7 قطاعات</span></h1>
+<p style="margin: 0; font-size: 18px; color: #C3CAD5; max-width: 560px">مجموعة استثمارية قابضة تدير محفظة من الشركات التشغيلية في النقل والخدمات اللوجستية، النقل البري، الشحن والتخليص، المقاولات، الاستشارات الهندسية، تقنية المعلومات والتطوير العقاري، وتفتح المجال للمستثمرين والشركاء للمشاركة في نموّها بما يتماشى مع رؤية المملكة 2030.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#companies" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 12px; background: {{accent}}; color: #10141C; font-weight: 700; font-size: 16px; text-decoration: none">استكشف شركاتنا<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg></a>
+<a href="#invest" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 12px; border: 1.5px solid #3A4458; color: #F3F1EC; font-weight: 700; font-size: 16px; text-decoration: none">فرص الاستثمار</a>
+</div>
+<dl style="margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column-reverse; padding: 16px 18px; border-radius: 14px; background: #151C29; border: 1px solid #222B3B"><dt style="font-size: 14px; color: #A9B1BF">شركة تابعة</dt><dd style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.2">11</dd></div>
+<div style="display: flex; flex-direction: column-reverse; padding: 16px 18px; border-radius: 14px; background: #151C29; border: 1px solid #222B3B"><dt style="font-size: 14px; color: #A9B1BF">قطاعات</dt><dd style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.2">7</dd></div>
+<div style="display: flex; flex-direction: column-reverse; padding: 16px 18px; border-radius: 14px; background: #151C29; border: 1px solid #222B3B"><dt style="font-size: 14px; color: #A9B1BF">موظف</dt><dd style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.2">500</dd></div>
+<div style="display: flex; flex-direction: column-reverse; padding: 16px 18px; border-radius: 14px; background: #151C29; border: 1px solid #222B3B"><dt style="font-size: 14px; color: #A9B1BF">سنة التأسيس</dt><dd style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.2">2021</dd></div>
+</dl>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; position: relative">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: 230px 230px; gap: 14px">
+<figure style="position: relative; margin: 0; grid-row: span 2; border-radius: 22px; overflow: hidden; background: #1A2231; border: 1px solid #263042">
+<img src="./assets/co-land-freight.webp" alt="شاحنات أسطول النقل على الطريق" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+</figure>
+<figure style="position: relative; margin: 0; border-radius: 22px; overflow: hidden; background: #1A2231; border: 1px solid #263042">
+<img src="./assets/co-warehousing-express.webp" alt="فريق العمل داخل المستودع" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+</figure>
+<figure style="position: relative; margin: 0; border-radius: 22px; overflow: hidden; background: #1A2231; border: 1px solid #263042">
+<img src="./assets/co-contracting.webp" alt="مشروع إنشائي قيد التنفيذ" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+</figure>
+</div>
+<div style="position: absolute; bottom: -20px; left: 20px; display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 16px; background: #F5F3EF; color: #141A24; border: 1px solid #E2DDD4">
+<span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: {{accent}}; color: #10141C; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg></span>
+<span style="display: flex; flex-direction: column; line-height: 1.35"><span style="font-weight: 700; font-size: 15px">محفظة متوافقة مع رؤية 2030</span><span style="font-size: 13px; color: #4A5262">نمو مستدام وعوائد في كل قطاع</span></span>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="قطاعات المجموعة" style="padding: 40px 24px 80px">
+<div style="max-width: 1200px; margin: 0 auto">
+<p style="margin: 0 0 16px; font-size: 14px; color: #A9B1BF">نعمل في سبعة قطاعات</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px">
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"></path><path d="M14 10h4l3 3v3h-7z"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></span><span style="font-weight: 600; font-size: 15px; line-height: 1.5">النقل والخدمات اللوجستية</span></li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l6-4v16"></path><path d="M10 21V3h10v18"></path><path d="M14 7h2M14 11h2M14 15h2"></path><path d="M2 21h20"></path></svg></span><span style="font-weight: 600; font-size: 15px; line-height: 1.5">المقاولات والبناء</span></li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21 8 3"></path><path d="M20 21 16 3"></path><path d="M12 4v4"></path><path d="M12 12v4"></path><path d="M12 20v1"></path></svg></span><span style="font-weight: 600; font-size: 15px; line-height: 1.5">النقل البري</span></li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"></path><path d="m3 8 9 5 9-5"></path><path d="M12 13v8"></path></svg></span><span style="font-weight: 600; font-size: 15px; line-height: 1.5">الشحن والتخليص</span></li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"></path><circle cx="12" cy="8" r="2"></circle><path d="M10.8 9.6 5 21"></path><path d="M13.2 9.6 19 21"></path><path d="M7 16h10"></path></svg></span><span style="font-weight: 600; font-size: 15px; line-height: 1.5">الاستشارات الهندسية</span></li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4"></path><path d="M16 8l4 4-4 4"></path><path d="M13.5 5l-3 14"></path></svg></span><span style="font-weight: 600; font-size: 15px; line-height: 1.5">تقنية المعلومات</span></li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"></path><path d="M6 21V9h12v12"></path><path d="M10 21v-4h4v4"></path><path d="M9 12h.01M15 12h.01"></path></svg></span><span style="font-weight: 600; font-size: 15px; line-height: 1.5">التطوير العقاري</span></li>
+</ul>
+</div>
+</section>
+
+<section id="about" style="background: #F5F3EF; color: #141A24; padding: 96px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #B04A0C"><span aria-hidden="true" style="width: 28px; height: 2px; background: #B04A0C"></span>من نحن</p>
+<h2 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.3">مجموعة واحدة، وخبرات متعددة</h2>
+<p style="margin: 0; font-size: 17px; color: #3B4352">مجموعة بن ربعي القابضة هي مجموعة سعودية رائدة تضم 11 شركة متخصصة تعمل في قطاعات متنوعة تشمل النقل والخدمات اللوجستية، النقل البري، الشحن والتخليص الجمركي، المقاولات والبناء، الاستشارات الهندسية، تكنولوجيا المعلومات، والتطوير العقاري. تسعى المجموعة لتحقيق التميز والريادة في جميع قطاعاتها تماشياً مع رؤية المملكة 2030.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<div style="padding: 22px; border-radius: 18px; background: #FFFFFF; border: 1px solid #E2DDD4; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">رؤيتنا</h3>
+<p style="margin: 0; font-size: 15px; color: #4A5262">نطمح لأن تكون مجموعة شركاتنا من الشركات الرائدة في المجالات المختلفة، ولا نطمح فحسب، بل نعمل على جعل هذه الرؤية واقعاً ملموساً ضمن إطار الرؤية الشاملة للمملكة العربية السعودية.</p>
+</div>
+<div style="padding: 22px; border-radius: 18px; background: #FFFFFF; border: 1px solid #E2DDD4; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">رسالتنا</h3>
+<p style="margin: 0; font-size: 15px; color: #4A5262">العمل على تحقيق رؤية مملكتنا العربية السعودية في التطور والتقدم والنهوض نحو المستقبل، من خلال فريق عمل مؤهل وتقنيات حديثة.</p>
+</div>
+</div>
+<div style="padding: 22px; border-radius: 18px; background: #141A24; color: #F3F1EC; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">أهدافنا</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px 20px; font-size: 15px; color: #D5DAE2">
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F07A26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 5px"><path d="m5 12 5 5 9-10"></path></svg>تقديم خدمات نقل وشحن متقدمة محلياً ودولياً</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F07A26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 5px"><path d="m5 12 5 5 9-10"></path></svg>توفير حلول تخزين مرنة تلبي احتياجات جميع القطاعات</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F07A26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 5px"><path d="m5 12 5 5 9-10"></path></svg>تأجير سيارات بأسعار تنافسية وخيارات فاخرة</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F07A26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 5px"><path d="m5 12 5 5 9-10"></path></svg>تحقيق الاستدامة في النقل والتوصيل المبرد</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F07A26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 5px"><path d="m5 12 5 5 9-10"></path></svg>دعم رواد الأعمال بالتكنولوجيا والحلول الرقمية</li>
+</ul>
+</div>
+</div>
+<figure style="position: relative; flex: 1 1 400px; min-width: 0; margin: 0; height: 560px; border-radius: 24px; background: #1A2231; border: 1px solid #DAD4CA; overflow: hidden">
+<img src="./assets/hq-jeddah.webp" alt="المقر الرئيسي لمجموعة بن ربعي القابضة في جدة" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<div aria-hidden="true" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: linear-gradient(to top, rgba(10, 14, 22, 0.94) 0%, rgba(10, 14, 22, 0.45) 42%, rgba(10, 14, 22, 0) 72%)"></div>
+<figcaption style="position: absolute; bottom: 0; right: 0; left: 0; padding: 30px 30px 34px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; color: #F3F1EC">
+<span style="padding: 6px 14px; border-radius: 999px; background: {{accent}}; color: #10141C; font-size: 13px; font-weight: 800">المقر الرئيسي · جدة</span>
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: clamp(22px, 2.4vw, 30px); font-weight: 800; line-height: 1.35">مركز قيادة الأعمال والاستثمار</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.75; color: #D5DAE2; max-width: 44ch">ندير عملياتنا ومشاريعنا التنموية من قلب جدة نحو كافة مناطق المملكة العربية السعودية.</p>
+</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="companies" style="padding: 96px 24px">
+<style>
+.co-card{transition: border-color .2s ease}
+.co-card:hover{border-color: #2F3A4D}
+.co-toggle{transition: background-color .18s ease, border-color .18s ease, color .18s ease}
+.co-toggle:hover{border-color: #F07A26}
+.co-grid{display: grid; grid-template-columns: 1fr; gap: 20px}
+@media (min-width: 1024px){.co-grid{grid-template-columns: 1fr 1fr}}
+</style>
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: {{accent}}"><span aria-hidden="true" style="width: 28px; height: 2px; background: {{accent}}"></span>محفظة الشركات</p>
+<h2 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(28px, 3.1vw, 42px); line-height: 1.3">شركات المجموعة والكيانات التشغيلية</h2>
+<p style="margin: 0; font-size: 17px; color: #B6BFCE; line-height: 1.75; max-width: 672px">استكشف كياناتنا المتخصصة عبر القطاعات المختلفة، واضغط على أي شركة لعرض قيادتها التنفيذية ونطاق خدماتها الكامل.</p>
+</div>
+<div style="padding: 8px 16px; border-radius: 12px; background: #151C29; border: 1px solid #222B3B; font-size: 14px; font-weight: 600; color: #D5DAE2">المعروض: <span style="font-family: 'Cairo', sans-serif; font-weight: 800; color: {{accent}}; font-size: 16px">{{shownCount}}</span></div>
+</div>
+<div role="group" aria-label="تصفية الشركات حسب القطاع" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="6">
+<sc-if value="{{c.active}}" hint-placeholder-val="{{ false }}">
+<button type="button" aria-pressed="true" onClick="{{c.pick}}" style="min-height: 44px; padding: 0 18px; border-radius: 12px; border: 1px solid {{accent}}; background: {{accent}}; color: #10141C; font-size: 14.5px; font-weight: 700; cursor: pointer">{{c.label}}</button>
+</sc-if>
+<sc-if value="{{c.inactive}}" hint-placeholder-val="{{ true }}">
+<button type="button" aria-pressed="false" onClick="{{c.pick}}" style="min-height: 44px; padding: 0 18px; border-radius: 12px; border: 1px solid #222B3B; background: #151C29; color: #D5DAE2; font-size: 14.5px; font-weight: 600; cursor: pointer">{{c.label}}</button>
+</sc-if>
+</sc-for>
+</div>
+<div class="co-grid">
+<sc-for list="{{companies}}" as="co" hint-placeholder-count="8">
+<article class="co-card" style="border-radius: 20px; background: #151C29; border: 1px solid {{co.borderColor}}; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div>
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 12px">
+<div style="display: flex; align-items: center; gap: 12px; min-width: 0">
+<span aria-hidden="true" style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 16px">{{co.n}}</span>
+<div style="min-width: 0">
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 700; font-size: 20px; color: #F3F1EC; line-height: 1.4">{{co.name}}</h3>
+<span style="font-size: 13px; font-weight: 600; color: {{accent}}">{{co.catLabel}}</span>
+</div>
+</div>
+<button type="button" class="co-toggle" aria-expanded="{{co.openAttr}}" aria-controls="co-panel-{{co.n}}" onClick="{{co.toggle}}" style="flex-shrink: 0; white-space: nowrap; padding: 7px 14px; border-radius: 12px; font-size: 12.5px; font-weight: 700; cursor: pointer; border: 1px solid {{co.btnBorder}}; background: {{co.btnBg}}; color: {{co.btnFg}}">{{co.toggleLabel}}</button>
+</div>
+<p style="margin: 0; font-size: 15px; color: #C3CAD5; line-height: 1.85">{{co.desc}}</p>
+<sc-if value="{{co.open}}">
+<div id="co-panel-{{co.n}}" style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #222B3B; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; font-weight: 600; color: #A9B1BF; background: rgba(10, 14, 22, 0.9); padding: 9px 14px; border-radius: 12px; border: 1px solid #222B3B"><span style="color: {{accent}}; font-weight: 700">القيادة التنفيذية:</span> {{co.manager}}</div>
+<p style="margin: 0; font-size: 14.5px; color: #D5DAE2; line-height: 1.85">{{co.full}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px">
+<sc-for list="{{co.services}}" as="s"><span style="padding: 4px 12px; border-radius: 999px; background: #0E131D; border: 1px solid #2A3446; font-size: 12.5px; font-weight: 500; color: #E5E8EF">{{s}}</span></sc-for>
+</div>
+</div>
+</sc-if>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="holding-title" style="background:#F5F3EF; color:#141A24; padding:96px 24px">
+<div style="max-width:1200px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; gap:56px">
+<div style="flex:1 1 520px; min-width:0">
+<p style="margin:0; display:inline-flex; align-items:center; gap:10px; font-size:14px; font-weight:600; color:#B04A0C"><span aria-hidden="true" style="width:28px; height:2px; background:#B04A0C"></span>مجموعة استثمارية قابضة</p>
+<h2 id="holding-title" style="margin:14px 0 0; font-family:'Cairo',sans-serif; font-weight:800; font-size:clamp(30px,3.4vw,46px); line-height:1.3">شركة قابضة تدير محفظة استثمارية متعددة القطاعات</h2>
+<p style="margin:16px 0 0; font-size:17px; color:#3B4352; line-height:1.8; max-width:580px">تعمل مجموعة بن ربعي القابضة كشركة قابضة تستثمر في شركات تشغيلية متخصصة، وتدير محفظتها بمنظور استثماري طويل الأمد يقوم على التنويع، والحوكمة، ورفع كفاءة التشغيل.</p>
+<ul style="list-style:none; margin:28px 0 0; padding:0; display:flex; flex-direction:column; gap:14px">
+<li style="display:flex; gap:14px; align-items:flex-start; font-size:16px; color:#2B3342; line-height:1.7"><span aria-hidden="true" style="flex-shrink:0; width:30px; height:30px; border-radius:9px; background:#141A24; color:#F07A26; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:14px; font-family:'Cairo',sans-serif">01</span><span><strong style="font-weight:700">محفظة متعددة القطاعات</strong> — 11 شركة تابعة تعمل في 7 قطاعات، ما يوزّع المخاطر ويصنع مصادر دخل متكاملة.</span></li>
+<li style="display:flex; gap:14px; align-items:flex-start; font-size:16px; color:#2B3342; line-height:1.7"><span aria-hidden="true" style="flex-shrink:0; width:30px; height:30px; border-radius:9px; background:#141A24; color:#F07A26; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:14px; font-family:'Cairo',sans-serif">02</span><span><strong style="font-weight:700">حوكمة ومهنية</strong> — مجلس إدارة وإدارة تنفيذية متخصصة، وسياسات واضحة للاستثمار وإدارة المخاطر.</span></li>
+<li style="display:flex; gap:14px; align-items:flex-start; font-size:16px; color:#2B3342; line-height:1.7"><span aria-hidden="true" style="flex-shrink:0; width:30px; height:30px; border-radius:9px; background:#141A24; color:#F07A26; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:14px; font-family:'Cairo',sans-serif">03</span><span><strong style="font-weight:700">نمو طويل الأمد</strong> — إعادة استثمار العوائد في توسعة الشركات، ودعم مسارها بما يتوافق مع رؤية المملكة 2030.</span></li>
+</ul>
+<div style="margin-top:30px; display:flex; flex-wrap:wrap; gap:12px">
+<a href="Invest.dc.html" style="min-height:52px; display:inline-flex; align-items:center; padding:0 26px; border-radius:12px; background:#F07A26; color:#10141C; text-decoration:none; font-weight:700; font-size:16px">صفحة علاقات المستثمرين</a>
+<a href="#contact" style="min-height:52px; display:inline-flex; align-items:center; padding:0 26px; border-radius:12px; border:1.5px solid #C9C2B6; color:#141A24; text-decoration:none; font-weight:700; font-size:16px">تواصل معنا</a>
+</div>
+</div>
+<div style="flex:1 1 340px; min-width:0; padding:30px; border-radius:26px; background:#141A24; color:#F3F1EC; border:1px solid #2A333F">
+<p style="margin:0; font-size:13px; font-weight:600; letter-spacing:.04em; color:#A9B1BF">المجموعة بالأرقام</p>
+<dl style="margin:20px 0 0; display:flex; flex-direction:column; gap:0">
+<div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:18px 0; border-bottom:1px solid #2A333F"><dt style="font-size:15px; color:#C3CAD5">شركة تابعة</dt><dd style="margin:0; font-family:'Cairo',sans-serif; font-weight:800; font-size:40px; line-height:1; color:#F07A26">11</dd></div>
+<div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:18px 0; border-bottom:1px solid #2A333F"><dt style="font-size:15px; color:#C3CAD5">قطاعات تشغيلية</dt><dd style="margin:0; font-family:'Cairo',sans-serif; font-weight:800; font-size:40px; line-height:1; color:#F07A26">7</dd></div>
+<div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:18px 0; border-bottom:1px solid #2A333F"><dt style="font-size:15px; color:#C3CAD5">موظف</dt><dd style="margin:0; font-family:'Cairo',sans-serif; font-weight:800; font-size:40px; line-height:1; color:#F07A26">500</dd></div>
+<div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:18px 0"><dt style="font-size:15px; color:#C3CAD5">سنة التأسيس</dt><dd style="margin:0; font-family:'Cairo',sans-serif; font-weight:800; font-size:40px; line-height:1; color:#F07A26">2021</dd></div>
+</dl>
+<p style="margin:20px 0 0; font-size:14px; color:#A9B1BF; line-height:1.7">قيادة مركزية للمحفظة، واستقلالية تشغيلية لكل شركة تابعة.</p>
+</div>
+</div>
+</section>
+<section id="invest" style="padding: 96px 24px; background: #0A0E16; border-top: 1px solid #1C2433; color: #F3F1EC">
+<div style="max-width: 1200px; margin: 0 auto">
+<div style="max-width: 780px; margin-bottom: 48px">
+<p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: {{accent}}"><span aria-hidden="true" style="width: 28px; height: 2px; background: {{accent}}"></span>علاقات المستثمرين</p>
+<h2 style="margin: 14px 0 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(28px, 3.1vw, 42px); line-height: 1.3; color: #FFFFFF">استثمر في مجموعة تنمو مع رؤية 2030</h2>
+<p style="margin: 14px 0 0; font-size: 17px; color: #B6BFCE; line-height: 1.8">نقدم للمستثمرين الأفراد والمؤسسات باقات استثمارية مرنة وموثقة بعقود نظامية وعوائد مدروسة ترتبط بأصول حقيقية ومشاريع قائمة.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 56px">
+<div style="padding: 22px; border-radius: 20px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span>
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 700; font-size: 18px; color: #FFFFFF">الشراكات الاستراتيجية</h3>
+<p style="margin: 0; font-size: 14.5px; color: #B6BFCE; line-height: 1.8">الدخول في تحالفات ومشاريع مشتركة لتنفيذ العقود الحكومية والخاصة الكبرى.</p>
+</div>
+<div style="padding: 22px; border-radius: 20px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3z"></path><path d="M14 10h4l3 3v3h-7z"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></span>
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 700; font-size: 18px; color: #FFFFFF">توسعة الأسطول والتخزين</h3>
+<p style="margin: 0; font-size: 14.5px; color: #B6BFCE; line-height: 1.8">تمويل شراء الشاحنات وتطوير المستودعات اللوجستية بعوائد تشغيلية دورية.</p>
+</div>
+<div style="padding: 22px; border-radius: 20px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"></path><path d="M6 21V9h12v12"></path><path d="M10 21v-4h4v4"></path></svg></span>
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 700; font-size: 18px; color: #FFFFFF">التطوير العقاري</h3>
+<p style="margin: 0; font-size: 14.5px; color: #B6BFCE; line-height: 1.8">المساهمة في تطوير المجمعات السكنية والتجارية والمستودعات النموذجية.</p>
+</div>
+<div style="padding: 22px; border-radius: 20px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 12px; background: rgba(240, 122, 38, 0.12); color: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg></span>
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 700; font-size: 18px; color: #FFFFFF">التقنية والتطبيقات</h3>
+<p style="margin: 0; font-size: 14.5px; color: #B6BFCE; line-height: 1.8">الاستثمار في المنصات الرقمية وحلول تتبع الأساطيل والخدمات الذكية.</p>
+</div>
+</div>
+<div id="packages" style="display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start">
+<div style="max-width: 720px; margin: 0 auto; padding: 32px; border-radius: 24px; background: #151C29; border: 1px solid #222B3B; box-shadow: 0 30px 60px -40px rgba(0, 0, 0, 0.8)">
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 24px; color: #FFFFFF">اطلب اجتماعاً مع فريق الاستثمار</h3>
+<p style="margin: 6px 0 24px; font-size: 14px; color: #A9B1BF; line-height: 1.7">سيتواصل معك مستشار علاقات المستثمرين خلال 24 ساعة عمل لتزويدك بملف الفرص الاستثمارية.</p>
+<form id="investorForm" aria-label="طلب اجتماع مع فريق الاستثمار" style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="invName" style="font-size: 14px; font-weight: 600; color: #D5DAE2">الاسم الكامل *</label>
+<input type="text" id="invName" required placeholder="مثال: عبدالله محمد الغامدي" style="width: 100%; min-height: 44px; padding: 0 16px; border-radius: 12px; background: #0A0E16; border: 1px solid #222B3B; color: #FFFFFF; font-size: 15px; font-family: inherit">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="invPhone" style="font-size: 14px; font-weight: 600; color: #D5DAE2">رقم الجوال *</label>
+<input type="tel" id="invPhone" required dir="ltr" placeholder="+966 5X XXX XXXX" style="width: 100%; min-height: 44px; padding: 0 16px; border-radius: 12px; background: #0A0E16; border: 1px solid #222B3B; color: #FFFFFF; font-size: 15px; text-align: right; font-family: inherit">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="invPackageSelect" style="font-size: 14px; font-weight: 600; color: #D5DAE2">الباقة الاستثمارية المختارة</label>
+<select id="invPackageSelect" style="width: 100%; min-height: 44px; padding: 0 16px; border-radius: 12px; background: #0A0E16; border: 1px solid #222B3B; color: #FFFFFF; font-size: 15px; font-family: inherit">
+<option value="الباقة الفضية">الباقة الفضية (10,000 - 95,000 ر.س)</option>
+<option value="الباقة الذهبية" selected>الباقة الذهبية (100,000 - 245,000 ر.س)</option>
+<option value="الباقة البلاتينية">الباقة البلاتينية (250,000 - 500,000 ر.س)</option>
+<option value="شراكة استراتيجية مخصصة">شراكة استراتيجية مخصصة (+500,000 ر.س)</option>
+</select>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="invNotes" style="font-size: 14px; font-weight: 600; color: #D5DAE2">ملاحظات إضافية (اختياري)</label>
+<textarea id="invNotes" rows="3" placeholder="اذكر القطاع المفضل أو الوقت المناسب للتواصل..." style="width: 100%; padding: 12px 16px; border-radius: 12px; background: #0A0E16; border: 1px solid #222B3B; color: #FFFFFF; font-size: 15px; font-family: inherit; resize: vertical"></textarea>
+</div>
+<button type="submit" style="margin-top: 4px; min-height: 48px; border-radius: 12px; border: none; background: {{accent}}; color: #10141C; font-weight: 700; font-size: 16px; font-family: inherit; cursor: pointer; box-shadow: 0 14px 30px -16px rgba(240, 122, 38, 0.6)">إرسال طلب الاستثمار</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<section id="news" style="background: #F5F3EF; color: #141A24; padding: 88px 24px">
+<style>
+.ns-feature{transition:transform .22s cubic-bezier(.2,.7,.3,1), box-shadow .22s ease}
+.ns-feature:hover{transform:translateY(-4px);box-shadow:0 34px 64px -32px rgba(20,26,36,.45)}
+.ns-item{transition:background-color .18s ease}
+.ns-item:hover{background:#FBF8F3}
+.ns-item:hover .ns-item-title,.ns-feature:hover .ns-feature-title{color:#B04A0C}
+.ns-tab{transition:border-color .18s ease,color .18s ease,background-color .18s ease}
+.ns-tab:hover{border-color:#B9AF9F;color:#141A24}
+.ns-tab[aria-pressed="true"]:hover{color:#F7F4EF}
+.ns-chip{position:absolute;top:16px;inset-inline-start:16px;padding:6px 14px;border-radius:999px;background:#F07A26;color:#10141C;font-size:13px;font-weight:800;box-shadow:0 10px 24px -12px rgba(10,14,22,.65)}
+.ns-date{position:absolute;bottom:16px;inset-inline-start:16px;padding:6px 12px;border-radius:999px;background:rgba(10,14,22,.72);color:#EDE9E1;font-size:12.5px;font-weight:600;backdrop-filter:blur(4px)}
+.ns-vignette{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,14,22,.55),rgba(10,14,22,.05) 55%,transparent)}
+.ns-side > .ns-item + .ns-item{border-top:0}
+@media (max-width:980px){.ns-grid{grid-template-columns:1fr !important}}
+@media (prefers-reduced-motion:reduce){.ns-feature{transition:none}.ns-feature:hover{transform:none}.ns-item{transition:none}}
+</style>
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 30px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #B04A0C"><span aria-hidden="true" style="width: 28px; height: 2px; background: #B04A0C"></span>المركز الإعلامي</p>
+<h2 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(28px, 3.2vw, 42px); line-height: 1.3">أخبار المجموعة والمستجدات</h2>
+</div>
+<div role="group" aria-label="تصنيفات الأخبار" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{newsTabs}}" as="nt" hint-placeholder-count="5">
+<sc-if value="{{nt.active}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="ns-tab" aria-pressed="true" onClick="{{nt.pick}}" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #141A24; background: #141A24; color: #F7F4EF; font-size: 14.5px; font-weight: 700; cursor: pointer">{{nt.label}}</button>
+</sc-if>
+<sc-if value="{{nt.inactive}}" hint-placeholder-val="{{ true }}">
+<button type="button" class="ns-tab" aria-pressed="false" onClick="{{nt.pick}}" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D9D2C6; background: #FFFFFF; color: #3B4352; font-size: 14.5px; font-weight: 600; cursor: pointer">{{nt.label}}</button>
+</sc-if>
+</sc-for>
+</div>
+</div>
+<div class="ns-grid" style="display: grid; grid-template-columns: {{newsGridCols}}; gap: 24px; align-items: stretch">
+<sc-if value="{{hasNewsFeatured}}" hint-placeholder-val="{{ false }}">
+<a href="#" class="ns-feature" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #FFFFFF; border: 1px solid #E7E1D8; text-decoration: none; color: inherit; box-shadow: 0 18px 44px -30px rgba(20,26,36,.4)">
+<div style="position: relative; height: 330px; background: #16202E">
+<img src="{{newsFeatured.img}}" alt="{{newsFeatured.alt}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<div class="ns-vignette" aria-hidden="true"></div>
+<span class="ns-chip">{{newsFeatured.catLabel}}</span>
+</div>
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 13.5px; font-weight: 600; color: #64748B">{{newsFeatured.date}}</span>
+<h3 class="ns-feature-title" style="margin: 0; font-family: 'Cairo', sans-serif; font-size: clamp(22px, 2.2vw, 28px); font-weight: 800; line-height: 1.4; color: #141A24; transition: color .18s ease">{{newsFeatured.title}}</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.75; color: #4A5262">{{newsFeatured.excerpt}}</p>
+<span style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 800; color: #B04A0C; font-size: 15px">اقرأ التفاصيل الكاملة —<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg></span>
+</div>
+</a>
+</sc-if>
+<div class="ns-side" style="display: flex; flex-direction: column; gap: 16px">
+<sc-for list="{{newsItems}}" as="n" hint-placeholder-count="3">
+<a href="#" class="ns-item" style="display: flex; flex-direction: column; gap: 10px; padding: 20px 22px; border-radius: 18px; background: #FFFFFF; border: 1px solid #E7E1D8; text-decoration: none; color: inherit">
+<span style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; color: #7A8291"><span style="padding: 3px 10px; border-radius: 999px; background: #F5E4D7; color: #8E3C09; font-weight: 700">{{n.catLabel}}</span><span>{{n.date}}</span></span>
+<span class="ns-item-title" style="font-family: 'Cairo', sans-serif; font-size: 18px; font-weight: 700; line-height: 1.55; color: #141A24; transition: color .18s ease">{{n.title}}</span>
+<span style="font-size: 14.5px; line-height: 1.7; color: #4A5262">{{n.excerpt}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-hidden="true" style="background: linear-gradient(to bottom, #F5F3EF 0%, #F5F3EF 62%, #FFFFFF 100%); padding: 0 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 18px; padding: 52px 0">
+<span style="flex: 1 1 auto; height: 1px; background: linear-gradient(to left, rgba(217,210,198,0), #C9BFB0)"></span>
+<span style="display: inline-flex; align-items: center; gap: 10px; flex: 0 0 auto">
+<span aria-hidden="true" style="width: 44px; height: 1px; background: #C9BFB0"></span>
+<span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 2px; background: #B04A0C; transform: rotate(45deg); box-shadow: 0 0 0 7px rgba(176,74,12,.08)"></span>
+<span aria-hidden="true" style="width: 44px; height: 1px; background: #C9BFB0"></span>
+</span>
+<span style="flex: 1 1 auto; height: 1px; background: linear-gradient(to right, rgba(217,210,198,0), #C9BFB0)"></span>
+</div>
+</section>
+
+<section id="partners" style="background: #FFFFFF; color: #141A24; padding: 72px 24px 88px">
+<style>
+.np-tile{transition:background-color .18s ease,color .18s ease}
+.np-tile:hover{background:#FBF8F3;color:#141A24}
+.np-tile:hover .np-name{color:#141A24}
+@media (max-width: 1020px){.np-wall{grid-template-columns:repeat(3,minmax(0,1fr)) !important}}
+@media (max-width: 680px){.np-wall{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+</style>
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 30px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 620px">
+<p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #B04A0C"><span aria-hidden="true" style="width: 28px; height: 2px; background: #B04A0C"></span>شركاء النجاح</p>
+<h2 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(28px, 3.2vw, 42px); line-height: 1.3">سعدنا بالعمل مع جهات حكومية وخاصة</h2>
+</div>
+<p style="margin: 0; font-size: 15px; color: #7A8291; max-width: 380px">نفخر بثقة عملائنا في القطاعين الحكومي والخاص، ونسعى لتوسيع نطاق شراكاتنا.</p>
+</div>
+<ul class="np-wall" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; background: #E7E1D8; border: 1px solid #E7E1D8; border-radius: 20px; overflow: hidden">
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">الهيئة العامة للنقل</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">السعودية للشحن</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">الهيئة العامة للموانئ</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">سبل</span></li>
+<li class="np-tile" lang="en" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 16px; color: #5B6272; line-height: 1.5; transition: color .18s ease">Maersk</span></li>
+<li class="np-tile" lang="en" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 16px; color: #5B6272; line-height: 1.5; transition: color .18s ease">MSC</span></li>
+<li class="np-tile" lang="en" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 16px; color: #5B6272; line-height: 1.5; transition: color .18s ease">Hapag-Lloyd</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">حمولة</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">سيار</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">المجدوعي</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">شركة المطاحن الثالثة</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">تعمير الحديد</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">حديد الوطنية</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">حديد الراجحي</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">شركة أجيز لصناعة الحديد</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">مصنع شركة المتالي للمنتجات الحديدية</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">حسام الدين</span></li>
+<li class="np-tile" lang="en" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 16px; color: #5B6272; line-height: 1.5; transition: color .18s ease">RSF</span></li>
+<li class="np-tile" lang="en" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 16px; color: #5B6272; line-height: 1.5; transition: color .18s ease">AKN</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">برنامج تطوير الصناعة الوطنية والخدمات اللوجستية</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">وزارة الشؤون البلدية والقروية</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">الهيئة الملكية لمحافظة العلا</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">الهيئة العامة للترفيه</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">الهيئة الملكية لمدينة مكة المكرمة والمشاعر المقدسة</span></li>
+<li class="np-tile" style="min-height: 104px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 14px; text-align: center"><span class="np-name" style="font-weight: 700; font-size: 15.5px; color: #5B6272; line-height: 1.5; transition: color .18s ease">الهيئة العامة للطيران المدني</span></li>
+</ul>
+</div>
+</section>
+
+<section id="contact" style="padding: 96px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 640px">
+<p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: {{accent}}"><span aria-hidden="true" style="width: 28px; height: 2px; background: {{accent}}"></span>تواصل معنا</p>
+<h2 style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.3">نسعد بتواصلكم</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<a href="tel:+966549111274" style="display: flex; align-items: center; gap: 14px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B; text-decoration: none; color: #F3F1EC"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: {{accent}}; color: #10141C; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.4"><span style="font-size: 14px; color: #A9B1BF">اتصل بنا</span><span dir="ltr" style="font-weight: 700; font-size: 17px; text-align: right">+966 54 911 1274</span></span></a>
+<a href="https://wa.me/966549111274" style="display: flex; align-items: center; gap: 14px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B; text-decoration: none; color: #F3F1EC"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #25D366; color: #0B1F12; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.4"><span style="font-size: 14px; color: #A9B1BF">واتساب</span><span style="font-weight: 700; font-size: 17px">راسلنا مباشرة</span></span></a>
+<a href="mailto:info@binrabiee.sa" style="display: flex; align-items: center; gap: 14px; padding: 18px; border-radius: 16px; background: #151C29; border: 1px solid #222B3B; text-decoration: none; color: #F3F1EC"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: {{accent}}; color: #10141C; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.4"><span style="font-size: 14px; color: #A9B1BF">البريد الإلكتروني</span><span dir="ltr" style="font-weight: 700; font-size: 17px; text-align: right">info@binrabiee.sa</span></span></a>
+<div style="display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: #151C29; border: 1px solid #222B3B">
+<div style="display: flex; align-items: center; gap: 14px; padding: 18px"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: {{accent}}; color: #10141C; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span style="display: flex; flex-direction: column; line-height: 1.5"><span style="font-size: 14px; color: #A9B1BF">العنوان</span><span style="font-weight: 700; font-size: 17px">جدة، المملكة العربية السعودية</span></span></div>
+<div style="position: relative; height: 200px; background: #151C29; display: flex; align-items: flex-end; justify-content: flex-start; padding: 14px">
+<img src="./assets/bfad012def9399071ab1950b1fa06095.svg" alt="خريطة توضيحية لموقع المقر في جدة" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<a href="#" style="position: relative; background: rgba(14, 19, 29, 0.88); min-height: 44px; display: inline-flex; align-items: center; padding: 0 18px; border-radius: 10px; border: 1px solid #3A4458; color: #F3F1EC; text-decoration: none; font-weight: 600; font-size: 14px">افتح في الخرائط</a>
+</div>
+</div>
+</div>
+<form aria-label="نموذج التواصل" style="flex: 1 1 480px; min-width: 0; padding: 28px; border-radius: 22px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 20px; font-weight: 700">أرسل لنا رسالة</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="c-name" style="font-size: 14px; color: #C3CAD5">الاسم</label><input id="c-name" type="text" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="c-phone" style="font-size: 14px; color: #C3CAD5">رقم الجوال</label><input id="c-phone" type="tel" dir="ltr" placeholder="05xxxxxxxx" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px; text-align: right"></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="c-email" style="font-size: 14px; color: #C3CAD5">البريد الإلكتروني</label><input id="c-email" type="email" dir="ltr" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="c-co" style="font-size: 14px; color: #C3CAD5">الجهة المعنية</label>
+<select id="c-co" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px">
+<option>المجموعة (استفسار عام)</option>
+<option>TCO للخدمات اللوجستية</option>
+<option>بن ربعي للنقليات</option>
+<option>بن ربعي اكس بريس</option>
+<option>الربعي للاستشارات الهندسية</option>
+<option>مقاولو الخليج للمقاولات</option>
+<option>التطوير العقاري</option>
+
+<option>بن ربعي لخدمات الأعمال المتكاملة</option>
+</select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="c-msg" style="font-size: 14px; color: #C3CAD5">تفاصيل رسالتك</label><textarea id="c-msg" rows="4" style="padding: 12px 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px; resize: vertical"></textarea></div>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #C3CAD5"><input type="checkbox" style="width: 20px; height: 20px; margin: 3px 0 0; accent-color: #F07A26; flex-shrink: 0">أوافق على سياسة الخصوصية ومعالجة بياناتي للرد على رسالتي.</label>
+<button type="submit" style="min-height: 52px; padding: 0 28px; border-radius: 12px; border: none; background: {{accent}}; color: #10141C; font-size: 16px; font-weight: 700; cursor: pointer">إرسال</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer style="background: #080B12; border-top: 1px solid #1C2433; padding: 56px 24px 28px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between">
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 12px; max-width: 360px">
+<span style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 22px">بن ربعي القابضة</span>
+<p style="margin: 0; font-size: 15px; color: #A9B1BF">مجموعة سعودية قابضة تضم 11 شركة متخصصة في 7 قطاعات، مقرها جدة.</p>
+<div style="display: flex; gap: 8px; margin-top: 6px">
+<a href="#" aria-label="لينكدإن" style="width: 44px; height: 44px; border-radius: 10px; border: 1px solid #2F3A4D; display: flex; align-items: center; justify-content: center; color: #D5DAE2"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"></path></svg></a>
+<a href="#" aria-label="إكس" style="width: 44px; height: 44px; border-radius: 10px; border: 1px solid #2F3A4D; display: flex; align-items: center; justify-content: center; color: #D5DAE2"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4 4 20"></path></svg></a>
+<a href="#" aria-label="إنستغرام" style="width: 44px; height: 44px; border-radius: 10px; border: 1px solid #2F3A4D; display: flex; align-items: center; justify-content: center; color: #D5DAE2"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5v.01"></path></svg></a>
+<a href="#" aria-label="فيسبوك" style="width: 44px; height: 44px; border-radius: 10px; border: 1px solid #2F3A4D; display: flex; align-items: center; justify-content: center; color: #D5DAE2"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg></a>
+<a href="#" aria-label="تيك توك" style="width: 44px; height: 44px; border-radius: 10px; border: 1px solid #2F3A4D; display: flex; align-items: center; justify-content: center; color: #D5DAE2"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 4c.5 2.5 2.5 4.5 5 4.5"></path></svg></a>
+</div>
+</div>
+<nav aria-label="روابط المجموعة" style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<span style="font-weight: 700; color: #F3F1EC">المجموعة</span>
+<a href="#about" style="color: #A9B1BF; text-decoration: none">من نحن</a>
+<a href="Invest.dc.html" style="color: #A9B1BF; text-decoration: none">الاستثمار</a>
+<a href="News.dc.html" style="color: #A9B1BF; text-decoration: none">الأخبار</a>
+<a href="#partners" style="color: #A9B1BF; text-decoration: none">شركاء النجاح</a>
+</nav>
+<nav aria-label="روابط الشركات" style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<span style="font-weight: 700; color: #F3F1EC">شركاتنا</span>
+<a href="#companies" style="color: #A9B1BF; text-decoration: none">TCO للخدمات اللوجستية</a>
+<a href="#companies" style="color: #A9B1BF; text-decoration: none">بن ربعي للنقليات</a>
+<a href="#companies" style="color: #A9B1BF; text-decoration: none">بن ربعي اكس بريس</a>
+<a href="#companies" style="color: #A9B1BF; text-decoration: none">كل الشركات</a>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<span style="font-weight: 700; color: #F3F1EC">تواصل</span>
+<a href="tel:+966549111274" dir="ltr" style="color: #A9B1BF; text-decoration: none; text-align: right">+966 54 911 1274</a>
+<a href="mailto:info@binrabiee.sa" dir="ltr" style="color: #A9B1BF; text-decoration: none; text-align: right">info@binrabiee.sa</a>
+<span style="color: #A9B1BF">جدة، المملكة العربية السعودية</span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 22px; border-top: 1px solid #1C2433; font-size: 14px; color: #8D96A6">
+<span>© 2026 مجموعة بن ربعي القابضة. جميع الحقوق محفوظة.</span>
+<div style="display: flex; gap: 18px">
+<a href="#" style="color: #A9B1BF">سياسة الخصوصية</a>
+<a href="#" style="color: #A9B1BF">الشروط والأحكام</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F07A26","options":["#F07A26","#E8691F","#F59E0B","#E4572E"]},"$preview":{"width":1440,"height":10200}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { cat: 'all', newsCat: 'all', openCo: null };
+  }
+  renderVals() {
+    const accent = this.props.accent ?? '#F07A26';
+    const cur = (this.state && this.state.cat) || 'all';
+    const ALL = [
+      { n: '01', name: 'TCO للخدمات اللوجستية', en: 'Logistics & Shipping', desc: 'شحن دولي بحري وجوي وتخليص جمركي', cat: 'logistics', catLabel: 'النقل واللوجستيات',
+        photo: 'محطة حاويات في الميناء', img: './assets/co-logistics-shipping.webp', manager: 'إياس أنور — المدير التنفيذي',
+        full: 'شركة TCO للخدمات اللوجستية هي إحدى الشركات الرائدة في مجال الشحن الدولي والتخليص الجمركي. تقدم الشركة خدمات شحن بحري وجوي وبري شامل من وإلى جميع أنحاء العالم، مع توفير حلول لوجستية متكاملة تشمل التخزين والتوزيع وإدارة سلسلة الإمداد. تعمل الشركة وفق أعلى المعايير الدولية لضمان سلامة وسرعة وصول البضائع.',
+        services: ['شحن بحري دولي', 'شحن جوي', 'تخليص جمركي', 'نقل بري', 'إدارة سلسلة الإمداد', 'تخزين وتوزيع'] },
+      { n: '02', name: 'بن ربعي للنقليات', en: 'Land Freight & Transportation', desc: 'نقل بري آمن وسريع وموثوق لجميع أنحاء المملكة', cat: 'logistics', catLabel: 'النقل واللوجستيات',
+        photo: 'شاحنات الأسطول على الطريق', img: './assets/co-land-freight.webp', manager: 'الإدارة العامة للمجموعة',
+        full: 'شركة بن ربعي للنقليات تقدم خدمات نقل بري متكاملة وآمنة في جميع أنحاء المملكة العربية السعودية ودول الخليج. تمتلك الشركة أسطولاً حديثاً من الشاحنات والمقطورات المجهزة لنقل جميع أنواع البضائع بما فيها المواد الخطرة والبضائع ذات الحجم الكبير. نلتزم بأعلى معايير السلامة وسرعة التسليم.',
+        services: ['نقل بضائع عام', 'نقل مواد خطرة', 'نقل معدات ثقيلة', 'نقل بين المدن', 'تتبع الشحنات', 'نقل مبرد'] },
+      { n: '03', name: 'بن ربعي اكس بريس', en: 'Warehousing & Express Storage', desc: 'حلول تخزين متطورة وخدمات طرود سريعة', cat: 'logistics', catLabel: 'النقل واللوجستيات',
+        photo: 'المستودع وأرفف التخزين', img: './assets/co-warehousing-express.webp', manager: 'طارق محمد أحمد — المدير التنفيذي',
+        full: 'شركة بن ربعي اكس بريس (طرد) للتخزين والطرود تقدم حلول تخزين متطورة وخدمات طرود سريعة وموثوقة. تمتلك الشركة مستودعات حديثة ومجهزة بأنظمة إدارة متقدمة تضمن سلامة وأمان المخزون. كما توفر خدمات توصيل طرود سريعة تغطي جميع مناطق المملكة مع نظام تتبع متكامل يتيح للعملاء متابعة شحناتهم.',
+        services: ['تخزين عام ومتخصص', 'مستودعات مكيفة', 'خدمات الطرود السريعة', 'التوصيل للمنازل', 'إدارة المخزون', 'نظام تتبع متكامل'] },
+      { n: '04', name: 'الربعي للاستشارات الهندسية', en: 'Engineering Consulting', desc: 'تصميم معماري وإشراف هندسي واستشارات', cat: 'services', catLabel: 'التطوير العقاري',
+        photo: 'مخطط هندسي على مكتب العمل', img: './assets/co-engineering-consulting.webp', manager: 'الفريق الهندسي — الإدارة الهندسية',
+        full: 'شركة الربعي للاستشارات الهندسية تقدم خدمات استشارية هندسية شاملة تشمل التصميم المعماري والإنشائي، الإشراف الهندسي على المشاريع، إدارة المشاريع، ودراسات الجدوى الهندسية. يضم فريقنا نخبة من المهندسين والمتخصصين ذوي الخبرة العالية في مختلف التخصصات الهندسية.',
+        services: ['تصميم معماري', 'تصميم إنشائي', 'إشراف هندسي', 'إدارة مشاريع', 'دراسات جدوى', 'تصميم داخلي'] },
+      { n: '05', name: 'مقاولو الخليج للمقاولات', en: 'Gulf Contractors', desc: 'مقاولات عامة وتشييد مبانٍ وبنية تحتية', cat: 'construction', catLabel: 'المقاولات',
+        photo: 'رافعات أبراج في موقع إنشاء', img: './assets/co-contracting.webp', manager: 'نادر إبراهيم أحمد عطوة — المدير التنفيذي',
+        full: 'شركة مقاولو الخليج للمقاولات العامة متخصصة في تنفيذ مشاريع البناء والتشييد والبنية التحتية. تمتلك الشركة خبرة واسعة في بناء المباني السكنية والتجارية والصناعية، وتنفيذ مشاريع الطرق والجسور وشبكات المياه والصرف الصحي. نعمل وفق أعلى معايير الجودة والسلامة المعتمدة.',
+        services: ['مقاولات عامة', 'مباني سكنية وتجارية', 'بنية تحتية', 'طرق وجسور', 'شبكات مياه وصرف', 'ترميم وتجديد'] },
+      { n: '06', name: 'التطوير العقاري', en: 'Real Estate Development', desc: 'تطوير المشاريع العقارية وإدارة الأملاك والمرافق', cat: 'services', catLabel: 'التطوير العقاري',
+        photo: 'مشروع تطوير عقاري مضاء ليلاً', img: './assets/co-real-estate.webp', manager: 'إدارة الشركة',
+        full: 'شركة التطوير العقاري متخصصة في تطوير المشاريع العقارية السكنية والتجارية وإدارة الأملاك والمرافق، من دراسة الجدوى وتصميم المشروع إلى التنفيذ والتشغيل والتسويق، وفق أعلى معايير الجودة والاستدامة.',
+        services: ['تطوير مشاريع سكنية', 'تطوير مشاريع تجارية', 'إدارة الأملاك', 'إدارة المرافق', 'تسويق عقاري', 'دراسات جدوى عقارية'] },
+      { n: '07', name: 'بن ربعي لخدمات الأعمال المتكاملة', en: 'Bin Rabie Business Services', desc: 'استشارات مالية وبرمجيات ودورات تدريبية', cat: 'services', catLabel: 'التطوير العقاري',
+        photo: 'اجتماع استشاري في قاعة الاجتماعات', img: './assets/co-business-services.webp', manager: 'إدارة الشركة',
+        full: 'شركة بن ربعي لخدمات الأعمال المتكاملة تقدم مجموعة شاملة من الخدمات التي تدعم نمو وتطوير الأعمال. تشمل خدماتنا الاستشارات المالية والإدارية، تطوير البرمجيات والحلول التقنية، الدورات التدريبية والتطوير المهني، والخدمات المحاسبية والقانونية.',
+        services: ['استشارات مالية', 'تطوير برمجيات', 'دورات تدريبية', 'خدمات محاسبية', 'استشارات إدارية', 'خدمات قانونية'] },
+      { n: '08', name: 'قسم تكنولوجيا المعلومات', en: 'CIO Department', desc: 'حلول تقنية وبرمجية متكاملة وتحول رقمي', cat: 'tech', catLabel: 'التكنولوجيا',
+        photo: 'خوادم مركز البيانات', img: './assets/co-it-department.webp', manager: 'م. أحمد مصطفى العشري — مدير القسم',
+        full: 'قسم تكنولوجيا المعلومات هو الذراع التقني لمجموعة بن ربعي القابضة. يعمل القسم على تطوير الحلول البرمجية المتكاملة، إدارة البنية التحتية التقنية، وقيادة مشاريع التحول الرقمي للمجموعة. نقدم حلولاً مبتكرة في مجال تطوير المواقع والتطبيقات، الأمن السيبراني، الحوسبة السحابية، وتحليل البيانات. نسعى لتحقيق التميز الرقمي ودعم جميع شركات المجموعة بأحدث التقنيات.',
+        services: ['تطوير مواقع وتطبيقات', 'الأمن السيبراني', 'الحوسبة السحابية', 'تحليل البيانات', 'التحول الرقمي', 'دعم تقني متكامل'] },
+    ];
+    const CATS = [
+      { id: 'all', label: 'الكل' },
+      { id: 'logistics', label: 'النقل واللوجستيات' },
+      { id: 'construction', label: 'المقاولات' },
+      { id: 'services', label: 'التطوير العقاري' },
+      { id: 'tech', label: 'التكنولوجيا' }
+    ];
+    const openCo = this.state && this.state.openCo;
+    const companies = ALL.filter((c) => cur === 'all' || c.cat === cur).map((c) => ({
+      ...c,
+      open: openCo === c.n,
+      openAttr: openCo === c.n ? 'true' : 'false',
+      chevronDeg: openCo === c.n ? 180 : 0,
+      servicesCount: c.services.length + ' خدمات',
+      toggleLabel: openCo === c.n ? 'إخفاء التفاصيل' : 'التفاصيل والخدمات',
+      borderColor: openCo === c.n ? 'rgba(240, 122, 38, 0.6)' : '#222B3B',
+      btnBg: openCo === c.n ? accent : '#0E131D',
+      btnFg: openCo === c.n ? '#10141C' : '#D5DAE2',
+      btnBorder: openCo === c.n ? accent : '#222B3B',
+      toggle: () => this.setState({ openCo: openCo === c.n ? null : c.n })
+    }));
+    const count = companies.length;
+    const shownCount = count === 1 ? 'جهة واحدة' : (count === 2 ? 'جهتان' : (count >= 11 ? count + ' جهة' : count + ' جهات'));
+    const NEWS_CATS = [
+      { id: 'all', label: 'الكل' },
+      { id: 'group', label: 'أخبار المجموعة' },
+      { id: 'projects', label: 'مشاريع' },
+      { id: 'partnerships', label: 'شراكات' },
+      { id: 'jobs', label: 'توظيف' }
+    ];
+    const NEWS = [
+      { key: 'featured', cat: 'group', catLabel: 'أخبار المجموعة', date: '18 نوفمبر 2026',
+        title: 'مجموعة بن ربعي القابضة تفتتح مركزها اللوجستي المتكامل الجديد في جدة بمساحة 45 ألف متر مربع',
+        excerpt: 'يضم المركز مستودعات ذكية عالية الارتفاع ومنطقة فرز آلية لخدمة قطاع التجارة الإلكترونية وسلاسل الإمداد في المنطقة الغربية.',
+        img: './assets/news-logistics-center.webp', alt: 'مركز لوجستي بمستودعات ذكية', featured: true },
+      { key: 'partners', cat: 'partnerships', catLabel: 'شراكات', date: '09 نوفمبر 2026',
+        title: 'توقيع اتفاقية نقل وتوريد استراتيجية لتعزيز أسطول النقل البري بـ 60 شاحنة حديثة',
+        excerpt: 'تستهدف الاتفاقية رفع كفاءة النقل بين الموانئ والمصانع الوطنية وفق أعلى معايير السلامة والاستدامة.',
+        img: './assets/news-fleet.webp', alt: 'أسطول شاحنات على الطريق' },
+      { key: 'projects', cat: 'projects', catLabel: 'مشاريع', date: '27 أكتوبر 2026',
+        title: 'مقاولو الخليج والربعي للاستشارات الهندسية تبدآن تنفيذ مجمع مستودعات ومكاتب تجارية',
+        excerpt: 'مشروع متكامل بنظام تسليم المفتاح يجمع بين التصميم الهندسي المستدام وسرعة الإنجاز.',
+        img: './assets/news-construction.webp', alt: 'موقع إنشاء مشروع' },
+      { key: 'jobs', cat: 'jobs', catLabel: 'توظيف', date: '14 أكتوبر 2026',
+        title: 'إطلاق برنامج «رواد بن ربعي» لاستقطاب وتأهيل الكفاءات الوطنية الشابة في الإدارة والهندسة',
+        excerpt: 'يستهدف البرنامج تدريب وتوظيف 75 خريجاً وخريجة في مختلف شركات المجموعة خلال العام الحالي.',
+        img: './assets/news-training.webp', alt: 'فريق عمل في جلسة تدريب' }
+    ];
+    const ncur = (this.state && this.state.newsCat) || 'all';
+    const nfiltered = NEWS.filter((n) => ncur === 'all' || n.cat === ncur);
+    const nfeatured = nfiltered.find((n) => n.featured) || nfiltered[0] || null;
+    const nside = nfiltered.filter((n) => n !== nfeatured);
+    const newsCols = nfeatured ? (nside.length ? '1.5fr 1fr' : '1fr') : '1fr';
+
+    return {
+      accent: accent,
+      newsTabs: NEWS_CATS.map((c) => ({
+        id: c.id,
+        label: c.label,
+        active: c.id === ncur,
+        inactive: c.id !== ncur,
+        pick: () => this.setState({ newsCat: c.id })
+      })),
+      newsFeatured: nfeatured,
+      hasNewsFeatured: !!nfeatured,
+      newsItems: nside,
+      newsGridCols: newsCols,
+      cats: CATS.map((c) => ({
+        id: c.id,
+        label: c.label,
+        active: c.id === cur,
+        inactive: c.id !== cur,
+        pick: () => this.setState({ cat: c.id })
+      })),
+      companies: companies,
+      shownCount: shownCount
+    };
+  }
+}
+</script>
+
+<script>
+(function () {
+  var EMAIL = 'info@binrabiee.sa';
+  function toast(msg) {
+    var t = document.getElementById('__dc_toast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = '__dc_toast';
+      t.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483646;' +
+        'background:#141A24;color:#F3F1EC;padding:14px 22px;border-radius:12px;' +
+        "font:600 15px/1.5 'Cairo',system-ui,sans-serif;box-shadow:0 12px 34px rgba(0,0,0,.35);" +
+        'opacity:0;transition:opacity .3s;pointer-events:none;max-width:90vw;text-align:center';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.opacity = '1';
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.style.opacity = '0'; }, 3400);
+  }
+  window.__dcToast = toast;
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[lang="en"]');
+    if (!a) return;
+    e.preventDefault();
+    toast('النسخة الإنجليزية قيد الإعداد — تواصل معنا وسنرسلها لك.');
+  });
+
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.id === 'news-form') return;
+    if (!f.querySelector('input,select,textarea')) return;
+    e.preventDefault();
+    var lines = [];
+    f.querySelectorAll('input,select,textarea').forEach(function (el) {
+      if (el.type === 'checkbox' && !el.checked) return;
+      if (el.type === 'submit' || !el.value) return;
+      var label = el.id ? document.querySelector('label[for="' + el.id + '"]') : null;
+      lines.push((label ? label.textContent.trim() + ': ' : '') + el.value);
+    });
+    var subject = f.getAttribute('aria-label') || 'رسالة من الموقع';
+    window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(lines.join('\n'));
+    toast('تم تجهيز رسالتك في تطبيق البريد الإلكتروني.');
+  }, true);
+})();
+</script>
+
+</body>
+</html>
