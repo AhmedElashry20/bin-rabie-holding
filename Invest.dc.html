@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=1440">
 <title>بن ربعي القابضة – علاقات المستثمرين</title>
 <script src="./_runtime/react.js"></script>
 <script src="./_runtime/react-dom.js"></script>
@@ -18,15 +18,19 @@ body{margin:0;background:#0E131D}
 html{scroll-behavior:smooth}
 section[id],div[id],article[id]{scroll-margin-top:96px}
 a{color:#F3F1EC}a:hover{color:#F07A26}
+.pf-item{transition:border-color .18s,background .18s,transform .18s}
+.pf-item:hover{border-color:#F07A26 !important;background:#141B27 !important;transform:translateY(-1px)}
+.pf-item:focus-visible{outline:2px solid #F07A26;outline-offset:2px}
 input,select,textarea,button{font-family:inherit}
-@media (max-width: 700px){[style*="grid-column: span"]{grid-column:auto !important}[style*="grid-row: span"]{grid-row:auto !important}}</style>
+@media (max-width: 700px){[style*="grid-column: span"]{grid-column:auto !important}[style*="grid-row: span"]{grid-row:auto !important}}.ry{display:inline-block;width:.86em;height:.96em;vertical-align:-.1em;fill:currentColor}
+</style>
 </helmet>
 <div dir="rtl" lang="ar" style="width: 100%; background: #0E131D; color: #F3F1EC; font-family: 'IBM Plex Sans Arabic', 'Cairo', system-ui, sans-serif; font-size: 16px; line-height: 1.7">
 
 <header style="position: sticky; top: 0; z-index: 20; background: rgba(14, 19, 29, 0.94); border-bottom: 1px solid #222B3B">
 <div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="Main.dc.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #F3F1EC">
-<span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; border: 1.5px dashed #5A6476; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #A9B1BF">الشعار</span>
+<img src="./assets/bin-rabie-mark.png" alt="شعار مجموعة بن ربعي القابضة" style="width: 46px; height: 46px; object-fit: contain; display: block">
 <span style="display: flex; flex-direction: column; line-height: 1.25">
 <span style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 20px">بن ربعي القابضة</span>
 <span lang="en" dir="ltr" style="font-size: 12px; color: {{accent}}; letter-spacing: 0.04em; text-align: right">Bin Rabie Holding</span>
@@ -41,7 +45,7 @@ input,select,textarea,button{font-family:inherit}
 </nav>
 <div style="display: flex; align-items: center; gap: 10px">
 <a href="#" lang="en" aria-label="English version" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4458; text-decoration: none; font-weight: 700; font-size: 14px; color: #F3F1EC">EN</a>
-<a href="#meeting" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 10px; background: {{accent}}; color: #10141C; text-decoration: none; font-weight: 700; font-size: 15px">اطلب اجتماعاً</a>
+<a href="#portfolio" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 10px; background: {{accent}}; color: #10141C; text-decoration: none; font-weight: 700; font-size: 15px">اطلب استثمار</a>
 </div>
 </div>
 </header>
@@ -56,7 +60,7 @@ input,select,textarea,button{font-family:inherit}
 <p style="margin: 0; font-size: 18px; color: #C3CAD5; max-width: 580px">نفتح المجال للمستثمرين والشركاء الاستراتيجيين للمساهمة في توسعة أعمال شركات مجموعة بن ربعي القابضة، ضمن محفظة متنوعة تتماشى مع مستهدفات رؤية المملكة 2030.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#documents" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 12px; background: {{accent}}; color: #10141C; font-weight: 700; font-size: 16px; text-decoration: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg>حمّل ملف المستثمرين (PDF)</a>
-<a href="#meeting" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 12px; border: 1.5px solid #3A4458; color: #F3F1EC; font-weight: 700; font-size: 16px; text-decoration: none">اطلب اجتماعاً</a>
+<a href="#portfolio" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 12px; border: 1.5px solid #3A4458; color: #F3F1EC; font-weight: 700; font-size: 16px; text-decoration: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v6H3z"></path><path d="M3 14h18v6H3z"></path><path d="M7 7h.01M7 17h.01"></path></svg>اطلب استثمار</a>
 </div>
 </div>
 <div style="flex: 1 1 380px; min-width: 0; padding: 28px; border-radius: 24px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 18px">
@@ -67,7 +71,7 @@ input,select,textarea,button{font-family:inherit}
 <div style="display: flex; flex-direction: column-reverse; padding: 16px; border-radius: 14px; background: #0E131D"><dt style="font-size: 14px; color: #A9B1BF">موظف</dt><dd style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.3">500</dd></div>
 <div style="display: flex; flex-direction: column-reverse; padding: 16px; border-radius: 14px; background: #0E131D"><dt style="font-size: 14px; color: #A9B1BF">المقر الرئيسي</dt><dd style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.3">جدة</dd></div>
 <div style="display: flex; flex-direction: column-reverse; padding: 16px; border-radius: 14px; background: #0E131D"><dt style="font-size: 14px; color: #A9B1BF">سنة التأسيس</dt><dd style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.3">2021</dd></div>
-<div style="display: flex; flex-direction: column-reverse; padding: 16px; border-radius: 14px; border: 1.5px dashed #3A4458"><dt style="font-size: 14px; color: #A9B1BF">رأس المال</dt><dd style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.6; color: #A9B1BF">قيد الاعتماد</dd></div>
+<div style="display: flex; flex-direction: column-reverse; padding: 16px; border-radius: 14px; background: #0E131D"><dt style="font-size: 14px; color: #A9B1BF">رأس المال</dt><dd style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.6">10 مليون <svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></dd></div>
 </dl>
 </div>
 </div>
@@ -105,38 +109,49 @@ input,select,textarea,button{font-family:inherit}
 </div>
 </section>
 
-<section aria-labelledby="portfolio-title" style="padding: 96px 24px">
+<section id="portfolio" aria-labelledby="portfolio-title" style="padding: 96px 24px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; flex-direction: column; gap: 8px; max-width: 680px">
 <p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: {{accent}}"><span aria-hidden="true" style="width: 28px; height: 2px; background: {{accent}}"></span>محفظة المجموعة</p>
 <h2 id="portfolio-title" style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.3">شركاتنا موزّعة على القطاعات</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px">
-<div style="grid-row: span 2; padding: 28px; border-radius: 22px; background: #151C29; border: 1px solid {{accent}}; display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 22px; font-weight: 700">النقل والخدمات اللوجستية</h3><span style="flex-shrink: 0; white-space: nowrap; padding: 4px 12px; border-radius: 999px; background: {{accent}}; color: #10141C; font-size: 13px; font-weight: 700">3 شركات</span></div>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
-<li style="display: flex; flex-direction: column; padding: 14px 16px; border-radius: 14px; background: #0E131D"><span style="font-weight: 700">TCO للخدمات اللوجستية</span><span style="font-size: 14px; color: #A9B1BF">شحن دولي بحري وجوي وتخليص جمركي</span></li>
-<li style="display: flex; flex-direction: column; padding: 14px 16px; border-radius: 14px; background: #0E131D"><span style="font-weight: 700">بن ربعي للنقليات</span><span style="font-size: 14px; color: #A9B1BF">نقل بري لجميع أنحاء المملكة</span></li>
-<li style="display: flex; flex-direction: column; padding: 14px 16px; border-radius: 14px; background: #0E131D"><span style="font-weight: 700">بن ربعي اكس بريس</span><span style="font-size: 14px; color: #A9B1BF">حلول تخزين وخدمات طرود سريعة</span></li>
+<div style="padding: 24px; border-radius: 22px; background: #151C29; border: 1px solid {{accent}}; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">النقل والخدمات اللوجستية</h3><span style="flex-shrink: 0; white-space: nowrap; padding: 4px 12px; border-radius: 999px; background: {{accent}}; color: #10141C; font-size: 13px; font-weight: 700">شركتان</span></div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+<li><a class="pf-item" href="#meeting" data-area="النقل والخدمات اللوجستية" style="display: flex; flex-direction: column; padding: 13px 15px; border-radius: 13px; background: #0E131D; border: 1px solid transparent; text-decoration: none"><span style="font-weight: 700">بن ربعي للنقليات</span><span style="font-size: 14px; color: #A9B1BF">نقل بري لجميع أنحاء المملكة</span></a></li>
+<li><a class="pf-item" href="#meeting" data-area="النقل والخدمات اللوجستية" style="display: flex; flex-direction: column; padding: 13px 15px; border-radius: 13px; background: #0E131D; border: 1px solid transparent; text-decoration: none"><span style="font-weight: 700">بن ربعي اكس بريس</span><span style="font-size: 14px; color: #A9B1BF">تخزين وخدمات طرود سريعة</span></a></li>
+</ul>
+</div>
+<div style="padding: 24px; border-radius: 22px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">الأغذية والتوزيع</h3><span style="padding: 4px 12px; border-radius: 999px; background: #222B3B; color: #D5DAE2; font-size: 13px; font-weight: 600">شركة واحدة</span></div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+<li><a class="pf-item" href="#meeting" data-area="الأغذية والتوزيع" style="display: flex; flex-direction: column; padding: 13px 15px; border-radius: 13px; background: #0E131D; border: 1px solid transparent; text-decoration: none"><span style="font-weight: 700">بن ربعي فود</span><span style="font-size: 14px; color: #A9B1BF">توريد وتوزيع المواد الغذائية بالجملة</span></a></li>
 </ul>
 </div>
 <div style="padding: 24px; border-radius: 22px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">التطوير العقاري</h3><span style="padding: 4px 12px; border-radius: 999px; background: #222B3B; color: #D5DAE2; font-size: 13px; font-weight: 600">شركتان</span></div>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #D5DAE2">
-<li>الربعي للاستشارات الهندسية</li>
-<li>بن ربعي لخدمات الأعمال المتكاملة</li>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+<li><a class="pf-item" href="#meeting" data-area="التطوير العقاري" style="display: flex; flex-direction: column; padding: 13px 15px; border-radius: 13px; background: #0E131D; border: 1px solid transparent; text-decoration: none"><span style="font-weight: 700">الحمد للتطوير العقاري</span><span style="font-size: 14px; color: #A9B1BF">تطوير مشاريع سكنية وتجارية</span></a></li>
+<li><a class="pf-item" href="#meeting" data-area="التطوير العقاري" style="display: flex; flex-direction: column; padding: 13px 15px; border-radius: 13px; background: #0E131D; border: 1px solid transparent; text-decoration: none"><span style="font-weight: 700">الربعي للاستشارات الهندسية</span><span style="font-size: 14px; color: #A9B1BF">تصميم وإشراف هندسي</span></a></li>
 </ul>
 </div>
 <div style="padding: 24px; border-radius: 22px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">المقاولات والبناء</h3><span style="padding: 4px 12px; border-radius: 999px; background: #222B3B; color: #D5DAE2; font-size: 13px; font-weight: 600">شركة واحدة</span></div>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #D5DAE2">
-<li>مقاولو الخليج للمقاولات</li>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+<li><a class="pf-item" href="#meeting" data-area="المقاولات والبناء" style="display: flex; flex-direction: column; padding: 13px 15px; border-radius: 13px; background: #0E131D; border: 1px solid transparent; text-decoration: none"><span style="font-weight: 700">بن ربعي للمقاولات</span><span style="font-size: 14px; color: #A9B1BF">مقاولات عامة وتشييد مبانٍ وبنية تحتية</span></a></li>
 </ul>
 </div>
-<div style="grid-column: span 2; padding: 24px; border-radius: 22px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">التقنية</h3><span style="padding: 4px 12px; border-radius: 999px; background: #222B3B; color: #D5DAE2; font-size: 13px; font-weight: 600">قسم داخلي</span></div>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #D5DAE2">
-<li>قسم تكنولوجيا المعلومات – حلول تقنية وتحول رقمي</li>
+<div style="padding: 24px; border-radius: 22px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">تأجير المركبات</h3><span style="padding: 4px 12px; border-radius: 999px; background: #222B3B; color: #D5DAE2; font-size: 13px; font-weight: 600">شركة واحدة</span></div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+<li><a class="pf-item" href="#meeting" data-area="تأجير المركبات" style="display: flex; flex-direction: column; padding: 13px 15px; border-radius: 13px; background: #0E131D; border: 1px solid transparent; text-decoration: none"><span style="font-weight: 700">تأجير السيارات</span><span style="font-size: 14px; color: #A9B1BF">تأجير مركبات قصير وطويل الأمد</span></a></li>
+</ul>
+</div>
+<div style="padding: 24px; border-radius: 22px; background: #151C29; border: 1px solid #222B3B; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">التقنية والتطبيقات</h3><span style="padding: 4px 12px; border-radius: 999px; background: #222B3B; color: #D5DAE2; font-size: 13px; font-weight: 600">شركة واحدة</span></div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+<li><a class="pf-item" href="#meeting" data-area="التقنية والتطبيقات" style="display: flex; flex-direction: column; padding: 13px 15px; border-radius: 13px; background: #0E131D; border: 1px solid transparent; text-decoration: none"><span style="font-weight: 700">شركة تكنولوجيا المعلومات</span><span style="font-size: 14px; color: #A9B1BF">حلول تقنية وتحول رقمي</span></a></li>
 </ul>
 </div>
 </div>
@@ -172,7 +187,7 @@ input,select,textarea,button{font-family:inherit}
 <article style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF; border: 1px solid #E2DDD4">
 <img src="./assets/co-real-estate.webp" alt="مشروع تطوير عقاري" style="display: block; width: 100%; height: 150px; object-fit: cover">
 <div style="padding: 22px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">التطوير العقاري</h3>
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">الحمد للتطوير العقاري</h3>
 <ul style="margin: 0; padding: 0 18px 0 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: #4A5262">
 <li>تطوير مشاريع عقارية</li>
 <li>إدارة وتشغيل المرافق</li>
@@ -181,11 +196,11 @@ input,select,textarea,button{font-family:inherit}
 </div>
 </article>
 <article style="display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #FFFFFF; border: 1px solid #E2DDD4">
-<img src="./assets/co-contracting.webp" alt="موقع إنشاء ورافعة" style="display: block; width: 100%; height: 150px; object-fit: cover">
+<img src="./assets/co-contracting.webp" alt="أعمال تسليح الأساسات في موقع إنشائي" style="display: block; width: 100%; height: 150px; object-fit: cover">
 <div style="padding: 22px; display: flex; flex-direction: column; gap: 10px">
 <h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700">المقاولات والبنية التحتية</h3>
 <ul style="margin: 0; padding: 0 18px 0 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: #4A5262">
-<li>مشاريع إنشائية مع مقاولو الخليج</li>
+<li>مشاريع إنشائية مع بن ربعي للمقاولات</li>
 <li>مشاريع بنية تحتية</li>
 <li>تصميم وإشراف هندسي</li>
 </ul>
@@ -214,10 +229,10 @@ input,select,textarea,button{font-family:inherit}
 <p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #F07A26"><span aria-hidden="true" style="width: 28px; height: 2px; background: #F07A26"></span>فرص استثمارية</p>
 <h2 id="packages-title" style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.3">استثمر معنا وضاعف عوائدك</h2>
 </div>
-<p style="margin: 0; max-width: 520px; font-size: 15px; color: #C3CAD5">ثلاث باقات استثمارية مرنة تبدأ من 10,000 ر.س بعوائد سنوية واضحة حسب مبلغ الاستثمار ومدة الاحتفاظ.</p>
+<p style="margin: 0; max-width: 520px; font-size: 15px; color: #C3CAD5">ثلاث باقات استثمارية مرنة تبدأ من 100,000 <svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg>، بعائد شهري متزايد حسب مبلغ الاستثمار ومدة الاحتفاظ (من 3 إلى 10 أشهر).</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; align-items: stretch">
-<div data-pkg="starter" data-amount="10000" style="position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; padding: 26px; border-radius: 20px; background: #151C29; border: 1px solid #222B3B; transition: border-color .25s, background .25s">
+<div data-pkg="starter" data-amount="100000" style="position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; padding: 26px; border-radius: 20px; background: #151C29; border: 1px solid #222B3B; transition: border-color .25s, background .25s">
 
 <div>
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px">
@@ -229,13 +244,13 @@ input,select,textarea,button{font-family:inherit}
 </div>
 <div style="background: #0E131D; border: 1px solid #222B3B; border-radius: 14px; padding: 14px 16px; margin-bottom: 16px">
 <span style="display: block; font-size: 13px; color: #A9B1BF; margin-bottom: 2px">مبلغ الاستثمار المقترح</span>
-<div style="display: flex; align-items: baseline; gap: 8px"><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-size: 30px; font-weight: 800; color: #F3F1EC">10,000</span><span style="font-size: 14px; font-weight: 600; color: #F07A26">ر.س</span></div>
+<div style="display: flex; align-items: baseline; gap: 8px"><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-size: 30px; font-weight: 800; color: #F3F1EC">100,000</span><span style="font-size: 14px; font-weight: 600; color: #F07A26"><svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></div>
 </div>
-<ul style="list-style: none; margin: 0; padding: 0; font-size: 15px"><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">نسبة العائد المتوقع</span><span style="font-weight: 700; color: #F07A26; background: rgba(240,122,38,.12); padding: 2px 10px; border-radius: 8px; font-size: 14px">12% سنوياً</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">الأرباح السنوية التقديرية</span><span style="font-weight: 600; color: #F3F1EC">1,200 ر.س</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">الإجمالي بعد سنة</span><span style="font-weight: 600; color: #34D399">11,200 ر.س</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 0"><span style="color: #A9B1BF">مدة الاستثمار</span><span style="font-weight: 600; color: #F3F1EC">12 شهر</span></li></ul>
+<ul style="list-style: none; margin: 0; padding: 0; font-size: 15px"><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">العائد الشهري</span><span style="font-weight: 700; color: #F07A26; background: rgba(240,122,38,.12); padding: 2px 10px; border-radius: 8px; font-size: 14px">4% شهرياً</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">إجمالي الأرباح التقديرية</span><span style="font-weight: 600; color: #F3F1EC">12,000 <svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">الإجمالي المتوقع عند نهاية المدة</span><span style="font-weight: 600; color: #34D399">112,000 <svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 0"><span style="color: #A9B1BF">مدة الاستثمار</span><span style="font-weight: 600; color: #F3F1EC">3 أشهر</span></li></ul>
 </div>
 <a href="#meeting" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; border-radius: 12px; background: #0E131D; border: 1px solid #222B3B; color: #F3F1EC; text-decoration: none; font-weight: 600; font-size: 15px"><span>ابدأ الاستثمار</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg></a>
 </div>
-<div data-pkg="growth" data-amount="50000" style="position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; padding: 26px; border-radius: 20px; background: #1B2330; border: 2px solid #F07A26; transition: border-color .25s, background .25s">
+<div data-pkg="growth" data-amount="250000" style="position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; padding: 26px; border-radius: 20px; background: #1B2330; border: 2px solid #F07A26; transition: border-color .25s, background .25s">
 <span style="position: absolute; top: -14px; left: 24px; background: #F07A26; color: #fff; font-size: 12px; font-weight: 700; padding: 4px 14px; border-radius: 999px; box-shadow: 0 6px 16px rgba(240,122,38,.35)">الأكثر طلباً</span>
 <div>
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px">
@@ -247,13 +262,13 @@ input,select,textarea,button{font-family:inherit}
 </div>
 <div style="background: #0E131D; border: 1px solid #222B3B; border-radius: 14px; padding: 14px 16px; margin-bottom: 16px">
 <span style="display: block; font-size: 13px; color: #A9B1BF; margin-bottom: 2px">مبلغ الاستثمار المقترح</span>
-<div style="display: flex; align-items: baseline; gap: 8px"><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-size: 30px; font-weight: 800; color: #F3F1EC">50,000</span><span style="font-size: 14px; font-weight: 600; color: #F07A26">ر.س</span></div>
+<div style="display: flex; align-items: baseline; gap: 8px"><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-size: 30px; font-weight: 800; color: #F3F1EC">250,000</span><span style="font-size: 14px; font-weight: 600; color: #F07A26"><svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></div>
 </div>
-<ul style="list-style: none; margin: 0; padding: 0; font-size: 15px"><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">نسبة العائد المتوقع</span><span style="font-weight: 700; color: #F07A26; background: rgba(240,122,38,.12); padding: 2px 10px; border-radius: 8px; font-size: 14px">16% سنوياً</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">الأرباح السنوية التقديرية</span><span style="font-weight: 600; color: #F3F1EC">8,000 ر.س</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">الإجمالي بعد سنة</span><span style="font-weight: 600; color: #34D399">58,000 ر.س</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 0"><span style="color: #A9B1BF">مدة الاستثمار</span><span style="font-weight: 600; color: #F3F1EC">12 شهر</span></li></ul>
+<ul style="list-style: none; margin: 0; padding: 0; font-size: 15px"><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">العائد الشهري</span><span style="font-weight: 700; color: #F07A26; background: rgba(240,122,38,.12); padding: 2px 10px; border-radius: 8px; font-size: 14px">6% شهرياً</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">إجمالي الأرباح التقديرية</span><span style="font-weight: 600; color: #F3F1EC">90,000 <svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">الإجمالي المتوقع عند نهاية المدة</span><span style="font-weight: 600; color: #34D399">340,000 <svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 0"><span style="color: #A9B1BF">مدة الاستثمار</span><span style="font-weight: 600; color: #F3F1EC">6 أشهر</span></li></ul>
 </div>
 <a href="#meeting" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; border-radius: 12px; background: #F07A26; color: #fff; text-decoration: none; font-weight: 700; font-size: 15px"><span>ابدأ الاستثمار</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg></a>
 </div>
-<div data-pkg="elite" data-amount="100000" style="position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; padding: 26px; border-radius: 20px; background: #151C29; border: 1px solid #222B3B; transition: border-color .25s, background .25s">
+<div data-pkg="elite" data-amount="500000" style="position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; padding: 26px; border-radius: 20px; background: #151C29; border: 1px solid #222B3B; transition: border-color .25s, background .25s">
 
 <div>
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px">
@@ -265,9 +280,9 @@ input,select,textarea,button{font-family:inherit}
 </div>
 <div style="background: #0E131D; border: 1px solid #222B3B; border-radius: 14px; padding: 14px 16px; margin-bottom: 16px">
 <span style="display: block; font-size: 13px; color: #A9B1BF; margin-bottom: 2px">مبلغ الاستثمار المقترح</span>
-<div style="display: flex; align-items: baseline; gap: 8px"><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-size: 30px; font-weight: 800; color: #F3F1EC">100,000</span><span style="font-size: 14px; font-weight: 600; color: #F07A26">ر.س</span></div>
+<div style="display: flex; align-items: baseline; gap: 8px"><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-size: 30px; font-weight: 800; color: #F3F1EC">500,000</span><span style="font-size: 14px; font-weight: 600; color: #F07A26"><svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></div>
 </div>
-<ul style="list-style: none; margin: 0; padding: 0; font-size: 15px"><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">نسبة العائد المتوقع</span><span style="font-weight: 700; color: #F07A26; background: rgba(240,122,38,.12); padding: 2px 10px; border-radius: 8px; font-size: 14px">20% سنوياً</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">الأرباح السنوية التقديرية</span><span style="font-weight: 600; color: #F3F1EC">20,000 ر.س</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">الإجمالي بعد سنة</span><span style="font-weight: 600; color: #34D399">120,000 ر.س</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 0"><span style="color: #A9B1BF">مدة الاستثمار</span><span style="font-weight: 600; color: #F3F1EC">12 شهر</span></li></ul>
+<ul style="list-style: none; margin: 0; padding: 0; font-size: 15px"><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">العائد الشهري</span><span style="font-weight: 700; color: #F07A26; background: rgba(240,122,38,.12); padding: 2px 10px; border-radius: 8px; font-size: 14px">8% شهرياً</span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">إجمالي الأرباح التقديرية</span><span style="font-weight: 600; color: #F3F1EC">400,000 <svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222B3B"><span style="color: #A9B1BF">الإجمالي المتوقع عند نهاية المدة</span><span style="font-weight: 600; color: #34D399">900,000 <svg class="ry" viewBox="0 0 1124.14 1256.39" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></span></li><li style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 0"><span style="color: #A9B1BF">مدة الاستثمار</span><span style="font-weight: 600; color: #F3F1EC">10 أشهر</span></li></ul>
 </div>
 <a href="#meeting" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; border-radius: 12px; background: #0E131D; border: 1px solid #222B3B; color: #F3F1EC; text-decoration: none; font-weight: 600; font-size: 15px"><span>ابدأ الاستثمار</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg></a>
 </div>
@@ -349,12 +364,13 @@ input,select,textarea,button{font-family:inherit}
 <h2 id="meeting-title" style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.3">لنتحدث عن فرصتك</h2>
 <p style="margin: 0; font-size: 16px; color: #4A5262">يتواصل معك فريق علاقات المستثمرين لترتيب اجتماع حضوري في جدة أو اجتماع مرئي.</p>
 <div style="display: flex; flex-direction: column; gap: 12px">
-<a href="mailto:info@binrabiee.sa" style="display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E2DDD4; text-decoration: none; color: #141A24"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: #141A24; color: #F3F1EC; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.4"><span style="font-size: 14px; color: #4A5262">بريد علاقات المستثمرين</span><span dir="ltr" style="font-weight: 700; text-align: right">info@binrabiee.sa</span></span></a>
+<a href="mailto:investment@binrabiee.sa" style="display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E2DDD4; text-decoration: none; color: #141A24"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: #141A24; color: #F3F1EC; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.4"><span style="font-size: 14px; color: #4A5262">بريد علاقات المستثمرين</span><span dir="ltr" style="font-weight: 700; text-align: right">investment@binrabiee.sa</span></span></a>
 <a href="tel:+966549111274" style="display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E2DDD4; text-decoration: none; color: #141A24"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: #141A24; color: #F3F1EC; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.4"><span style="font-size: 14px; color: #4A5262">الهاتف</span><span dir="ltr" style="font-weight: 700; text-align: right">+966 54 911 1274</span></span></a>
 </div>
 </div>
-<form aria-label="طلب اجتماع مع علاقات المستثمرين" style="flex: 2 1 560px; min-width: 0; padding: 30px; border-radius: 24px; background: #141A24; color: #F3F1EC; display: flex; flex-direction: column; gap: 16px">
-<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 21px; font-weight: 700">طلب اجتماع</h3>
+<form aria-label="طلب استثمار – علاقات المستثمرين" style="flex: 2 1 560px; min-width: 0; padding: 30px; border-radius: 24px; background: #141A24; color: #F3F1EC; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 21px; font-weight: 700">طلب استثمار</h3>
+<p id="m-pick" style="display: none; margin: 0; padding: 10px 14px; border-radius: 10px; background: rgba(240, 122, 38, 0.14); border: 1px solid rgba(240, 122, 38, 0.35); color: #F0C7A8; font-size: 14px; font-weight: 600"></p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-name" style="font-size: 14px; color: #C3CAD5">الاسم الكامل</label><input id="m-name" type="text" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px"></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-org" style="font-size: 14px; color: #C3CAD5">الجهة / الشركة</label><input id="m-org" type="text" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px"></div>
@@ -370,8 +386,10 @@ input,select,textarea,button{font-family:inherit}
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-area" style="font-size: 14px; color: #C3CAD5">مجال الاهتمام</label>
 <select id="m-area" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px">
 <option>النقل والخدمات اللوجستية</option>
+<option>الأغذية والتوزيع</option>
 <option>التطوير العقاري</option>
-<option>المقاولات والبنية التحتية</option>
+<option>المقاولات والبناء</option>
+<option>تأجير المركبات</option>
 <option>التقنية والتطبيقات</option>
 <option>أخرى</option>
 </select></div>
@@ -415,7 +433,7 @@ class Component extends DCLogic {
 
 <script>
 (function () {
-  var EMAIL = 'info@binrabiee.sa';
+  var EMAIL = 'investment' + '@' + 'binrabiee' + '.sa';
   function toast(msg) {
     var t = document.getElementById('__dc_toast');
     if (!t) {
@@ -441,22 +459,99 @@ class Component extends DCLogic {
     toast('النسخة الإنجليزية قيد الإعداد — تواصل معنا وسنرسلها لك.');
   });
 
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-area]');
+    if (!a) return;
+    var want = a.getAttribute('data-area');
+    var sel = document.getElementById('m-area');
+    if (!sel) return;
+    for (var i = 0; i < sel.options.length; i++) {
+      if (sel.options[i].textContent.trim() === want) { sel.selectedIndex = i; break; }
+    }
+    var card = document.getElementById('m-pick');
+    if (card) {
+      card.textContent = 'المجال المختار: ' + want;
+      card.style.display = 'block';
+    }
+    toast('تم اختيار المجال — أكمل بياناتك لإتمام الطلب.');
+  });
+
+  var ENDPOINT = 'https://formsubmit.co/ajax/e80eb21fbbaa595c77fca389d7d50b60';
+
   document.addEventListener('submit', function (e) {
     var f = e.target;
     if (!f || f.id === 'news-form') return;
     if (!f.querySelector('input,select,textarea')) return;
     e.preventDefault();
-    var lines = [];
+
+    var consent = f.querySelector('input[type="checkbox"]');
+    if (consent && !consent.checked) {
+      toast('يرجى الموافقة على سياسة الخصوصية قبل الإرسال.');
+      consent.focus();
+      return;
+    }
+
+    var btn = f.querySelector('button[type="submit"], input[type="submit"]');
+    var btnTxt = btn ? btn.textContent : '';
+    if (btn) { btn.disabled = true; btn.textContent = 'جارٍ الإرسال…'; }
+
+    var data = {
+      _subject: (f.getAttribute('aria-label') || 'رسالة من الموقع') + ' — ' + (document.title || ''),
+      _template: 'table',
+      _captcha: 'false',
+      'الصفحة': location.pathname
+    };
     f.querySelectorAll('input,select,textarea').forEach(function (el) {
-      if (el.type === 'checkbox' && !el.checked) return;
-      if (el.type === 'submit' || !el.value) return;
+      if (el.type === 'submit') return;
+      if (el.type === 'checkbox') {
+        if (!el.checked) return;
+        data['الموافقة على سياسة الخصوصية'] = 'نعم';
+        return;
+      }
+      if (el.type === 'radio') {
+        if (el.checked) data[el.name || 'اختيار'] = (el.parentNode ? el.parentNode.textContent.trim() : el.value);
+        return;
+      }
+      if (!el.value) return;
       var label = el.id ? document.querySelector('label[for="' + el.id + '"]') : null;
-      lines.push((label ? label.textContent.trim() + ': ' : '') + el.value);
+      data[label ? label.textContent.trim() : (el.id || el.name || 'حقل')] = el.value;
     });
-    var subject = f.getAttribute('aria-label') || 'رسالة من الموقع';
-    window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) +
-      '&body=' + encodeURIComponent(lines.join('\n'));
-    toast('تم تجهيز رسالتك في تطبيق البريد الإلكتروني.');
+
+    function restore() { if (btn) { btn.disabled = false; btn.textContent = btnTxt; } }
+
+    var finished = false;
+    function done() { if (finished) return false; finished = true; clearTimeout(slowNote); restore(); return true; }
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 120000);
+    var slowNote = setTimeout(function () { if (!finished && btn) btn.textContent = 'جارٍ الإرسال… قد يستغرق حتى دقيقة'; }, 4000);
+
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data),
+      signal: ctrl ? ctrl.signal : undefined
+    })
+      .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function (res) {
+        clearTimeout(timer);
+        if (res && (res.success === true || res.success === 'true')) {
+          if (!done()) return;
+          f.reset();
+          toast('تم إرسال رسالتك بنجاح، وسيتواصل معك فريقنا قريباً.');
+          return;
+        }
+        if (res && res.message) console.warn('[formsubmit] ' + res.message);
+        throw new Error('rejected');
+      })
+      .catch(function () {
+        clearTimeout(timer);
+        if (!done()) return;
+        var body = Object.keys(data).filter(function (k) { return k.charAt(0) !== '_'; })
+          .map(function (k) { return k + ': ' + data[k]; }).join('\n');
+        window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(data._subject) +
+          '&body=' + encodeURIComponent(body);
+        toast('تعذر الإرسال من المتصفح — فتحنا تطبيق البريد كبديل.');
+      });
   }, true);
 })();
 </script>
