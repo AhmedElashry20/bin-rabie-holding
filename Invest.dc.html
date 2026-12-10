@@ -375,7 +375,7 @@ input,select,textarea,button{font-family:inherit}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-name" style="font-size: 14px; color: #C3CAD5">الاسم الكامل</label><input id="m-name" type="text" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px"></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-org" style="font-size: 14px; color: #C3CAD5">الجهة / الشركة</label><input id="m-org" type="text" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="m-email" style="font-size: 14px; color: #C3CAD5">البريد الإلكتروني</label><input id="m-email" type="email" dir="ltr" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="m-email" style="font-size: 14px; color: #C3CAD5">البريد الإلكتروني (يصلك عليه موعد الاجتماع)</label><input id="m-email" type="email" dir="ltr" required autocomplete="email" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px"></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-phone" style="font-size: 14px; color: #C3CAD5">رقم الجوال</label><input id="m-phone" type="tel" dir="ltr" placeholder="05xxxxxxxx" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px; text-align: right"></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-type" style="font-size: 14px; color: #C3CAD5">نوع المستثمر</label>
 <select id="m-type" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px">
@@ -583,6 +583,7 @@ class Component extends DCLogic {
     if (consent && !consent.checked) { say('يرجى الموافقة على سياسة الخصوصية قبل الإرسال.'); consent.focus(); return; }
     if (val('m-name').length < 2) { say('اكتب الاسم الكامل.'); focus('m-name'); return; }
     if (val('m-phone').replace(/[\s\-()]/g, '').length < 7) { say('اكتب رقم جوال صحيح.'); focus('m-phone'); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(val('m-email'))) { say('اكتب بريدك الإلكتروني ليصلك موعد الاجتماع.'); focus('m-email'); return; }
     var mode = f.querySelector('input[name="m-mode"]:checked');
     if (!key) key = newKey();
     var body = {
@@ -602,7 +603,7 @@ class Component extends DCLogic {
           key = null;
           f.reset();
           var pick = document.getElementById('m-pick'); if (pick) pick.style.display = 'none';
-          say('تم استلام طلبك' + (x.d.number ? ' برقم ' + x.d.number : '') + '، وسيتواصل معك فريق علاقات المستثمرين قريبًا.');
+          say('تم استلام طلبك' + (x.d.number ? ' برقم ' + x.d.number : '') + '. سيراجع فريق علاقات المستثمرين طلبك، ويصلك موعد الاجتماع على بريدك الإلكتروني.');
           return;
         }
         if (x.status === 400 || x.status === 429) { say(x.d.error || 'تحقّق من البيانات ثم أعد الإرسال.'); return; }
