@@ -42,6 +42,7 @@ input,select,textarea,button{font-family:inherit}
 <a href="#packages" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">الباقات</a>
 <a href="Invest.dc.html" aria-current="page" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 700; color: #F3F1EC; background: #1E2635">الاستثمار</a>
 <a href="News.dc.html" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">الأخبار</a>
+<a href="Main.dc.html#app" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">التطبيق</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 10px">
 <a href="#" lang="en" aria-label="English version" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4458; text-decoration: none; font-weight: 700; font-size: 14px; color: #F3F1EC">EN</a>
@@ -368,7 +369,7 @@ input,select,textarea,button{font-family:inherit}
 <a href="tel:+966549111274" style="display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E2DDD4; text-decoration: none; color: #141A24"><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: #141A24; color: #F3F1EC; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span><span style="display: flex; flex-direction: column; line-height: 1.4"><span style="font-size: 14px; color: #4A5262">الهاتف</span><span dir="ltr" style="font-weight: 700; text-align: right">+966 54 911 1274</span></span></a>
 </div>
 </div>
-<form aria-label="طلب استثمار – علاقات المستثمرين" style="flex: 2 1 560px; min-width: 0; padding: 30px; border-radius: 24px; background: #141A24; color: #F3F1EC; display: flex; flex-direction: column; gap: 16px">
+<form id="invest-form" novalidate aria-label="طلب استثمار – علاقات المستثمرين" style="position: relative; flex: 2 1 560px; min-width: 0; padding: 30px; border-radius: 24px; background: #141A24; color: #F3F1EC; display: flex; flex-direction: column; gap: 16px">
 <h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 21px; font-weight: 700">طلب استثمار</h3>
 <p id="m-pick" style="display: none; margin: 0; padding: 10px 14px; border-radius: 10px; background: rgba(240, 122, 38, 0.14); border: 1px solid rgba(240, 122, 38, 0.35); color: #F0C7A8; font-size: 14px; font-weight: 600"></p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
@@ -378,31 +379,32 @@ input,select,textarea,button{font-family:inherit}
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-phone" style="font-size: 14px; color: #C3CAD5">رقم الجوال</label><input id="m-phone" type="tel" dir="ltr" placeholder="05xxxxxxxx" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px; text-align: right"></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-type" style="font-size: 14px; color: #C3CAD5">نوع المستثمر</label>
 <select id="m-type" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px">
-<option>فرد</option>
-<option>شركة</option>
-<option>صندوق استثماري</option>
-<option>جهة حكومية</option>
+<option value="individual">فرد</option>
+<option value="company">شركة</option>
+<option value="fund">صندوق استثماري</option>
+<option value="government">جهة حكومية</option>
 </select></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-area" style="font-size: 14px; color: #C3CAD5">مجال الاهتمام</label>
 <select id="m-area" style="min-height: 48px; padding: 0 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px">
-<option>النقل والخدمات اللوجستية</option>
-<option>الأغذية والتوزيع</option>
-<option>التطوير العقاري</option>
-<option>المقاولات والبناء</option>
-<option>تأجير المركبات</option>
-<option>التقنية والتطبيقات</option>
-<option>أخرى</option>
+<option value="logistics">النقل والخدمات اللوجستية</option>
+<option value="food">الأغذية والتوزيع</option>
+<option value="real_estate">التطوير العقاري</option>
+<option value="contracting">المقاولات والبناء</option>
+<option value="car_rental">تأجير المركبات</option>
+<option value="tech">التقنية والتطبيقات</option>
+<option value="other">أخرى</option>
 </select></div>
 </div>
 <fieldset style="margin: 0; padding: 0; border: none; display: flex; flex-direction: column; gap: 8px">
 <legend style="font-size: 14px; color: #C3CAD5; margin-bottom: 8px">طريقة الاجتماع</legend>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
-<label style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #2F3A4D; font-size: 15px"><input type="radio" name="m-mode" checked="" style="width: 18px; height: 18px; accent-color: #F07A26">حضوري في جدة</label>
-<label style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #2F3A4D; font-size: 15px"><input type="radio" name="m-mode" style="width: 18px; height: 18px; accent-color: #F07A26">اجتماع مرئي</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #2F3A4D; font-size: 15px"><input type="radio" name="m-mode" value="in_person_jeddah" checked="" style="width: 18px; height: 18px; accent-color: #F07A26">حضوري في جدة</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #2F3A4D; font-size: 15px"><input type="radio" name="m-mode" value="video" style="width: 18px; height: 18px; accent-color: #F07A26">اجتماع مرئي</label>
 </div>
 </fieldset>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="m-msg" style="font-size: 14px; color: #C3CAD5">نبذة عن طلبك</label><textarea id="m-msg" rows="3" style="padding: 12px 14px; border-radius: 10px; border: 1px solid #2F3A4D; background: #0E131D; color: #F3F1EC; font-size: 15px; resize: vertical"></textarea></div>
 <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #C3CAD5"><input type="checkbox" style="width: 20px; height: 20px; margin: 3px 0 0; accent-color: #F07A26; flex-shrink: 0">أوافق على سياسة الخصوصية ومعالجة بياناتي للتواصل بشأن طلبي.</label>
+<div aria-hidden="true" style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden"><label for="m-hp">اترك هذا الحقل فارغًا</label><input id="m-hp" name="hp" type="text" tabindex="-1" autocomplete="off"></div>
 <button type="submit" style="align-self: flex-start; min-height: 52px; padding: 0 28px; border-radius: 12px; border: none; background: {{accent}}; color: #10141C; font-size: 16px; font-weight: 700; cursor: pointer">أرسل الطلب</button>
 </form>
 </div>
@@ -418,6 +420,7 @@ input,select,textarea,button{font-family:inherit}
 <a href="#" style="color: #A9B1BF">سياسة الخصوصية</a>
 <a href="#" style="color: #A9B1BF">الشروط والأحكام</a>
 </div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><span style="font-size: 14px; color: #A9B1BF">تطبيق بن ربعي:</span><div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="https://apps.apple.com/app/id6780391699" target="_blank" rel="noopener noreferrer" aria-label="حمّله من App Store — تطبيق بن ربعي" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 20px; border-radius: 14px; border: 1px solid #3A4458; background: transparent; color: #F3F1EC; text-decoration: none"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"></rect><path d="M10.5 18.5h3"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.25; text-align: right"><span style="font-size: 12px; opacity: .8">حمّله من</span><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 18px">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=sa.binrabiee.binrabiee_app" target="_blank" rel="noopener noreferrer" aria-label="احصل عليه من Google Play — تطبيق بن ربعي" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 20px; border-radius: 14px; border: 1px solid #3A4458; background: transparent; color: #F3F1EC; text-decoration: none"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17a.8.8 0 0 0 1.2.7l14-8.5a.8.8 0 0 0 0-1.4l-14-8.5A.8.8 0 0 0 6 3.5z"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.25; text-align: right"><span style="font-size: 12px; opacity: .8">احصل عليه من</span><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 18px">Google Play</span></span></a></div></div>
 </div>
 </footer>
 
@@ -480,7 +483,7 @@ class Component extends DCLogic {
 
   document.addEventListener('submit', function (e) {
     var f = e.target;
-    if (!f || f.id === 'news-form') return;
+    if (!f || f.id === 'news-form' || f.id === 'invest-form') return;
     if (!f.querySelector('input,select,textarea')) return;
     e.preventDefault();
 
@@ -558,5 +561,64 @@ class Component extends DCLogic {
 
 
 
+<script>
+// طلب الاستثمار يُرسل إلى نظام بن ربعي (binrabiee.sa) فيظهر في صفحة «طلبات الاستثمار» برقم.
+// مفتاح الطلب ثابت حتى النجاح: إعادة الإرسال بعد انقطاع لا تنشئ طلبًا ثانيًا. البريد بديل عند تعذّر الاتصال فقط.
+(function () {
+  var API = 'https://binrabiee.sa/api/public/website/investment-requests';
+  var EMAIL = 'investment' + '@' + 'binrabiee' + '.sa';
+  var key = null;
+  function newKey() {
+    try { if (window.crypto && typeof window.crypto.randomUUID === 'function') return window.crypto.randomUUID(); } catch (e) { /* */ }
+    return Date.now().toString(36) + '-' + Math.random().toString(36).slice(2) + '-' + Math.random().toString(36).slice(2);
+  }
+  function val(id) { var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; }
+  function say(m) { if (typeof window.__dcToast === 'function') window.__dcToast(m); }
+  function focus(id) { var el = document.getElementById(id); if (el) el.focus(); }
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.id !== 'invest-form') return;
+    e.preventDefault();
+    var consent = f.querySelector('input[type="checkbox"]');
+    if (consent && !consent.checked) { say('يرجى الموافقة على سياسة الخصوصية قبل الإرسال.'); consent.focus(); return; }
+    if (val('m-name').length < 2) { say('اكتب الاسم الكامل.'); focus('m-name'); return; }
+    if (val('m-phone').replace(/[\s\-()]/g, '').length < 7) { say('اكتب رقم جوال صحيح.'); focus('m-phone'); return; }
+    var mode = f.querySelector('input[name="m-mode"]:checked');
+    if (!key) key = newKey();
+    var body = {
+      fullName: val('m-name'), organization: val('m-org'), email: val('m-email'), phone: val('m-phone'),
+      investorType: val('m-type'), interestArea: val('m-area'), meetingMode: mode ? mode.value : 'in_person_jeddah',
+      message: val('m-msg'), consent: true, source: 'website', hp: val('m-hp'), idempotencyKey: key
+    };
+    var btn = f.querySelector('button[type="submit"]');
+    var btnTxt = btn ? btn.textContent : '';
+    if (btn) { btn.disabled = true; btn.textContent = 'جارٍ الإرسال…'; }
+    function restore() { if (btn) { btn.disabled = false; btn.textContent = btnTxt; } }
+    fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { status: r.status, d: d || {} }; }); })
+      .then(function (x) {
+        restore();
+        if (x.status === 200 || x.status === 201) {
+          key = null;
+          f.reset();
+          var pick = document.getElementById('m-pick'); if (pick) pick.style.display = 'none';
+          say('تم استلام طلبك' + (x.d.number ? ' برقم ' + x.d.number : '') + '، وسيتواصل معك فريق علاقات المستثمرين قريبًا.');
+          return;
+        }
+        if (x.status === 400 || x.status === 429) { say(x.d.error || 'تحقّق من البيانات ثم أعد الإرسال.'); return; }
+        throw new Error('http ' + x.status);
+      })
+      .catch(function () {
+        restore();
+        var lines = ['الاسم: ' + body.fullName, 'الجهة: ' + body.organization, 'البريد: ' + body.email, 'الجوال: ' + body.phone,
+          'نوع المستثمر: ' + (document.getElementById('m-type') || {}).selectedOptions?.[0]?.textContent,
+          'مجال الاهتمام: ' + (document.getElementById('m-area') || {}).selectedOptions?.[0]?.textContent,
+          'طريقة الاجتماع: ' + (mode && mode.parentNode ? mode.parentNode.textContent.trim() : ''), 'نبذة: ' + body.message];
+        window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('طلب استثمار — علاقات المستثمرين') + '&body=' + encodeURIComponent(lines.join('\n'));
+        say('تعذّر الإرسال من المتصفح — فتحنا تطبيق البريد كبديل.');
+      });
+  }, true);
+})();
+</script>
 </body>
 </html>

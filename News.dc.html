@@ -37,6 +37,7 @@ input,select,textarea,button{font-family:inherit}
 <a href="Main.dc.html" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">شركاتنا</a>
 <a href="Invest.dc.html" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">الاستثمار</a>
 <a href="News.dc.html" aria-current="page" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 700; color: #F3F1EC; background: #1E2635">الأخبار</a>
+<a href="Main.dc.html#app" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">التطبيق</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 10px">
 <a href="#" lang="en" aria-label="English version" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4458; text-decoration: none; font-weight: 700; font-size: 14px; color: #F3F1EC">EN</a>
@@ -67,19 +68,60 @@ input,select,textarea,button{font-family:inherit}
 <section aria-label="قائمة الأخبار" style="background: #F5F3EF; color: #141A24; padding: 64px 24px 96px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
 
+<sc-if value="{{showDetail}}" hint-placeholder-val="{{ false }}">
+<article style="border-radius: 26px; overflow: hidden; background: #FFFFFF; border: 1px solid #E2DDD4">
+<div style="position: relative; height: clamp(220px, 34vw, 440px); background: #1A2231; overflow: hidden">
+<img src="{{detail.img}}" alt="{{detail.alt}}" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<div style="padding: clamp(22px, 4vw, 44px); display: flex; flex-direction: column; gap: 16px; max-width: 880px">
+<a href="News.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; color: #B04A0C; text-decoration: none; font-size: 15px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>كل الأخبار</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 14px; color: #4A5262"><span style="padding: 3px 12px; border-radius: 999px; background: #F5E4D7; color: #8E3C09; font-weight: 600">{{detail.catLabel}}</span><span>{{detail.date}}</span><span aria-hidden="true">·</span><span>{{detail.readLabel}}</span></div>
+<h2 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: clamp(26px, 2.8vw, 38px); font-weight: 800; line-height: 1.45">{{detail.title}}</h2>
+<sc-if value="{{detail.showSummary}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 18px; font-weight: 600; color: #3B4352">{{detail.summary}}</p>
+</sc-if>
+<sc-for list="{{detail.paragraphs}}" as="para" hint-placeholder-count="3">
+<p style="margin: 0; font-size: 17px; line-height: 1.95; color: #252C38; white-space: pre-line">{{para.text}}</p>
+</sc-for>
+<span style="align-self: flex-start; padding: 4px 12px; border-radius: 8px; background: #F5F3EF; font-size: 13px; color: #3B4352">{{detail.company}}</span>
+</div>
+</article>
+</sc-if>
+
+<sc-if value="{{missing}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="padding: 40px 28px; border-radius: 22px; background: #FFFFFF; border: 1px solid #E2DDD4; text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 18px; font-weight: 700">الخبر غير موجود أو لم يعد منشورًا.</p>
+<a href="News.dc.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 12px; background: #141A24; color: #F3F1EC; text-decoration: none; font-weight: 700; font-size: 15px">كل الأخبار</a>
+</div>
+</sc-if>
+
+<sc-if value="{{loading}}" hint-placeholder-val="{{ false }}">
+<p role="status" style="margin: 0; padding: 28px; text-align: center; font-size: 16px; color: #4A5262">جارٍ تحميل الأخبار…</p>
+</sc-if>
+
+<sc-if value="{{failed}}" hint-placeholder-val="{{ false }}">
+<div role="alert" style="padding: 32px 28px; border-radius: 22px; background: #FFFFFF; border: 1px solid #E2DDD4; text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 17px; font-weight: 700">تعذّر تحميل الأخبار. تحقّق من الاتصال ثم أعد المحاولة.</p>
+<button type="button" onClick="{{retry}}" style="min-height: 48px; padding: 0 22px; border-radius: 12px; border: none; background: #141A24; color: #F3F1EC; font-size: 15px; font-weight: 700; cursor: pointer">إعادة المحاولة</button>
+</div>
+</sc-if>
+
+<sc-if value="{{showList}}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{hasFeatured}}" hint-placeholder-val="{{ true }}">
 <article style="display: flex; flex-wrap: wrap; border-radius: 26px; overflow: hidden; background: #FFFFFF; border: 1px solid #E2DDD4">
 <div style="flex: 1 1 560px; min-width: 0; min-height: 360px; background: #1A2231; position: relative; overflow: hidden">
-<img src="./assets/news-logistics-center.webp" alt="مركز لوجستي بمستودعات ذكية" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<img src="{{featured.img}}" alt="{{featured.alt}}" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block">
 <span style="position: absolute; top: 18px; right: 18px; padding: 5px 14px; border-radius: 999px; background: #141A24; color: #F3F1EC; font-size: 13px; font-weight: 600">الخبر المميز</span>
 </div>
 <div style="flex: 1 1 420px; min-width: 0; padding: 36px; display: flex; flex-direction: column; gap: 14px; justify-content: center">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 14px; color: #4A5262"><span style="padding: 3px 12px; border-radius: 999px; background: #F5E4D7; color: #8E3C09; font-weight: 600">أخبار المجموعة</span><span>18 نوفمبر 2026</span><span aria-hidden="true">·</span><span>قراءة 4 دقائق</span></div>
-<h2 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: clamp(24px, 2.4vw, 32px); font-weight: 800; line-height: 1.4">مجموعة بن ربعي القابضة تفتتح مركزها اللوجستي المتكامل الجديد في جدة بمساحة 45 ألف متر مربع</h2>
-<p style="margin: 0; font-size: 16px; color: #4A5262">يضم المركز مستودعات ذكية عالية الارتفاع ومنطقة فرز آلية لخدمة قطاع التجارة الإلكترونية وسلاسل الإمداد في المنطقة الغربية.</p>
-<span style="align-self: flex-start; padding: 4px 12px; border-radius: 8px; background: #F5F3EF; font-size: 13px; color: #3B4352">مجموعة بن ربعي القابضة</span>
-<a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 12px; background: #141A24; color: #F3F1EC; text-decoration: none; font-weight: 700; font-size: 15px">اقرأ الخبر<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 14px; color: #4A5262"><span style="padding: 3px 12px; border-radius: 999px; background: #F5E4D7; color: #8E3C09; font-weight: 600">{{featured.catLabel}}</span><span>{{featured.date}}</span><span aria-hidden="true">·</span><span>{{featured.readLabel}}</span></div>
+<h2 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: clamp(24px, 2.4vw, 32px); font-weight: 800; line-height: 1.4">{{featured.title}}</h2>
+<p style="margin: 0; font-size: 16px; color: #4A5262">{{featured.summary}}</p>
+<span style="align-self: flex-start; padding: 4px 12px; border-radius: 8px; background: #F5F3EF; font-size: 13px; color: #3B4352">{{featured.company}}</span>
+<a href="{{featured.href}}" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 12px; background: #141A24; color: #F3F1EC; text-decoration: none; font-weight: 700; font-size: 15px">اقرأ الخبر<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg></a>
 </div>
 </article>
+</sc-if>
 
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
 <div role="group" aria-label="تصنيفات الأخبار" style="display: flex; flex-wrap: wrap; gap: 10px">
@@ -120,19 +162,31 @@ input,select,textarea,button{font-family:inherit}
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13px; color: #4A5262"><span style="padding: 2px 10px; border-radius: 999px; background: #F5E4D7; color: #8E3C09; font-weight: 600">{{it.catLabel}}</span><span>{{it.date}}</span></div>
 <h3 style="margin: 0; font-family: 'Cairo', sans-serif; font-size: 19px; font-weight: 700; line-height: 1.5">{{it.title}}</h3>
 <span style="font-size: 14px; color: #4A5262">{{it.company}}</span>
-<a href="#" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; color: #B04A0C; text-decoration: none; font-size: 15px">اقرأ المزيد<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg></a>
+<a href="{{it.href}}" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; color: #B04A0C; text-decoration: none; font-size: 15px">اقرأ المزيد<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg></a>
 </div>
 </article>
 </sc-for>
 </div>
 
+<sc-if value="{{multiPage}}" hint-placeholder-val="{{ true }}">
 <nav aria-label="صفحات الأخبار" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px">
-<a href="#" aria-label="الصفحة السابقة" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 14px; border-radius: 10px; border: 1px solid #D3CDC2; background: #FFFFFF; color: #3B4352; text-decoration: none">السابق</a>
-<a href="#" aria-current="page" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; background: #141A24; color: #F3F1EC; text-decoration: none; font-weight: 700">1</a>
-<a href="#" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid #D3CDC2; background: #FFFFFF; color: #3B4352; text-decoration: none">2</a>
-<a href="#" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid #D3CDC2; background: #FFFFFF; color: #3B4352; text-decoration: none">3</a>
-<a href="#" aria-label="الصفحة التالية" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 14px; border-radius: 10px; border: 1px solid #D3CDC2; background: #FFFFFF; color: #3B4352; text-decoration: none">التالي</a>
+<sc-if value="{{hasPrev}}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{prevPage}}" aria-label="الصفحة السابقة" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 14px; border-radius: 10px; border: 1px solid #D3CDC2; background: #FFFFFF; color: #3B4352; font-size: 15px; cursor: pointer">السابق</button>
+</sc-if>
+<sc-for list="{{pageBtns}}" as="pg" hint-placeholder-count="3">
+<sc-if value="{{pg.current}}" hint-placeholder-val="{{ false }}">
+<button type="button" aria-current="page" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 14px; border-radius: 10px; border: 1px solid #141A24; background: #141A24; color: #F3F1EC; font-size: 15px; font-weight: 700">{{pg.n}}</button>
+</sc-if>
+<sc-if value="{{pg.other}}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{pg.go}}" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 14px; border-radius: 10px; border: 1px solid #D3CDC2; background: #FFFFFF; color: #3B4352; font-size: 15px; cursor: pointer">{{pg.n}}</button>
+</sc-if>
+</sc-for>
+<sc-if value="{{hasNext}}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{nextPage}}" aria-label="الصفحة التالية" style="min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 14px; border-radius: 10px; border: 1px solid #D3CDC2; background: #FFFFFF; color: #3B4352; font-size: 15px; cursor: pointer">التالي</button>
+</sc-if>
 </nav>
+</sc-if>
+</sc-if>
 
 <div style="display: flex; flex-wrap: wrap; gap: 22px; margin-top: 16px">
 <div style="flex: 1 1 480px; min-width: 0; padding: 32px; border-radius: 24px; background: #141A24; color: #F3F1EC; display: flex; flex-direction: column; gap: 14px">
@@ -168,20 +222,89 @@ input,select,textarea,button{font-family:inherit}
 <a href="#" style="color: #A9B1BF">سياسة الخصوصية</a>
 <a href="#" style="color: #A9B1BF">الشروط والأحكام</a>
 </div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><span style="font-size: 14px; color: #A9B1BF">تطبيق بن ربعي:</span><div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="https://apps.apple.com/app/id6780391699" target="_blank" rel="noopener noreferrer" aria-label="حمّله من App Store — تطبيق بن ربعي" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 20px; border-radius: 14px; border: 1px solid #3A4458; background: transparent; color: #F3F1EC; text-decoration: none"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"></rect><path d="M10.5 18.5h3"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.25; text-align: right"><span style="font-size: 12px; opacity: .8">حمّله من</span><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 18px">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=sa.binrabiee.binrabiee_app" target="_blank" rel="noopener noreferrer" aria-label="احصل عليه من Google Play — تطبيق بن ربعي" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 20px; border-radius: 14px; border: 1px solid #3A4458; background: transparent; color: #F3F1EC; text-decoration: none"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17a.8.8 0 0 0 1.2.7l14-8.5a.8.8 0 0 0 0-1.4l-14-8.5A.8.8 0 0 0 6 3.5z"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.25; text-align: right"><span style="font-size: 12px; opacity: .8">احصل عليه من</span><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 18px">Google Play</span></span></a></div></div>
 </div>
 </footer>
 
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F07A26","options":["#F07A26","#E8691F","#F59E0B","#E4572E"]},"$preview":{"width":1440,"height":3900}}'>
+// الأخبار من نظام بن ربعي (binrabiee.sa) — تُنشر من صفحة «أخبار الموقع» في النظام وتظهر هنا خلال دقيقة.
+// كل النصوص تُعرض كنص (لا HTML). ?id=<معرّف> يعرض الخبر كاملًا.
+const NEWS_API = 'https://binrabiee.sa/api/public/website';
+const NEWS_ORIGIN = 'https://binrabiee.sa';
+const NEWS_FALLBACK_IMG = './assets/inv-skyline.webp';
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+function readLabel(m) {
+  if (m <= 1) return 'قراءة دقيقة';
+  if (m === 2) return 'قراءة دقيقتين';
+  return 'قراءة ' + m + (m <= 10 ? ' دقائق' : ' دقيقة');
+}
+function newsCard(n) {
+  return {
+    title: n.title, summary: n.summary, company: n.company, catLabel: n.categoryLabel,
+    date: n.dateLabel, readLabel: readLabel(n.readMinutes || 1),
+    img: n.image ? NEWS_ORIGIN + n.image : NEWS_FALLBACK_IMG, alt: n.imageAlt || n.title, photo: n.imageAlt || n.title,
+    href: 'News.dc.html?id=' + encodeURIComponent(n.id)
+  };
+}
+const EMPTY_CARD = { title: '', summary: '', company: '', catLabel: '', date: '', readLabel: '', img: NEWS_FALLBACK_IMG, alt: '', photo: '', href: 'News.dc.html' };
+
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { cat: 'all' };
+    let id = null;
+    try { id = new URLSearchParams(window.location.search).get('id'); } catch (e) { id = null; }
+    this.state = { cat: 'all', company: '', q: '', page: 1, loading: true, failed: false, data: null, detailId: id && UUID_RE.test(id) ? id : null, detail: null, missing: false };
+    this._seq = 0;
+  }
+  componentDidMount() {
+    window.__binRabieNews = { filter: (p) => this.go(Object.assign({ page: 1 }, p)) };
+    this.load();
+  }
+  componentWillUnmount() { if (window.__binRabieNews) delete window.__binRabieNews; }
+  go(patch) {
+    if (this.state.detailId && !('detailId' in patch)) {
+      patch = Object.assign({}, patch, { detailId: null, detail: null, missing: false });
+      try { window.history.replaceState(null, '', 'News.dc.html'); } catch (e) { /* */ }
+    }
+    this.setState(patch, () => this.load());
+  }
+  load() {
+    const st = this.state;
+    const seq = ++this._seq;
+    this.setState({ loading: true, failed: false });
+    let url;
+    if (st.detailId) {
+      url = NEWS_API + '/news/' + st.detailId;
+    } else {
+      const qs = new URLSearchParams({ page: String(st.page) });
+      if (st.cat !== 'all') qs.set('cat', st.cat);
+      if (st.company) qs.set('company', st.company);
+      if (st.q) qs.set('q', st.q);
+      url = NEWS_API + '/news?' + qs.toString();
+    }
+    fetch(url, { headers: { Accept: 'application/json' } })
+      .then((r) => {
+        if (r.status === 404 && st.detailId) return { __missing: true };
+        if (!r.ok) throw new Error('http ' + r.status);
+        return r.json();
+      })
+      .then((d) => {
+        if (seq !== this._seq) return;
+        if (st.detailId) {
+          if (!d.__missing) { try { document.title = d.title + ' – بن ربعي القابضة'; } catch (e) { /* */ } }
+          this.setState({ loading: false, detail: d.__missing ? null : d, missing: !!d.__missing });
+        } else {
+          this.setState({ loading: false, data: d });
+        }
+      })
+      .catch(() => { if (seq === this._seq) this.setState({ loading: false, failed: true }); });
   }
   renderVals() {
     const accent = this.props.accent ?? '#F07A26';
-    const cur = (this.state && this.state.cat) || 'all';
+    const st = this.state || {};
+    const cur = st.cat || 'all';
     const CATS = [
       { id: 'all', label: 'الكل' },
       { id: 'group', label: 'أخبار المجموعة' },
@@ -190,23 +313,25 @@ class Component extends DCLogic {
       { id: 'services', label: 'خدمات جديدة' },
       { id: 'jobs', label: 'توظيف' }
     ];
-    const LABELS = { group: 'أخبار المجموعة', projects: 'مشاريع', partners: 'شراكات', services: 'خدمات جديدة', jobs: 'توظيف' };
-    const ALL = [
-      { cat: 'partners', title: 'توقيع اتفاقية نقل وتوريد استراتيجية لتعزيز أسطول النقل البري بـ 60 شاحنة حديثة', company: 'بن ربعي للنقليات', photo: 'أسطول شاحنات على الطريق', date: '09 نوفمبر 2026', img: './assets/news-fleet.webp' },
-      { cat: 'projects', title: 'بن ربعي للمقاولات والربعي للاستشارات الهندسية تبدأان تنفيذ مجمع مستودعات ومكاتب تجارية', company: 'بن ربعي للمقاولات', photo: 'موقع إنشاء مشروع', date: '27 أكتوبر 2026', img: './assets/news-construction.webp' },
-      { cat: 'jobs', title: 'إطلاق برنامج «رواد بن ربعي» لاستقطاب وتأهيل الكفاءات الوطنية الشابة في الإدارة والهندسة', company: 'مجموعة بن ربعي القابضة', photo: 'جلسة تدريب', date: '14 أكتوبر 2026', img: './assets/news-training.webp' },
-      { cat: 'partners', title: 'شراكة جديدة لبن ربعي فود في الاستيراد والتوزيع الدولي', company: 'بن ربعي فود', photo: 'توقيع الاتفاقية', date: '26 أكتوبر 2026', img: './assets/co-logistics-shipping.webp' },
-      { cat: 'group', title: 'المجموعة تشارك في معرض متخصص بقطاع النقل', company: 'مجموعة بن ربعي القابضة', photo: 'جناح المجموعة في المعرض', date: '19 أكتوبر 2026', img: './assets/co-land-freight.webp' },
-      { cat: 'services', title: 'إطلاق منصة رقمية جديدة لشركات المجموعة', company: 'شركة تكنولوجيا المعلومات', photo: 'منصة رقمية', date: '11 أكتوبر 2026', img: './assets/co-it-department.webp' },
-      { cat: 'projects', title: 'مشروع تطوير عقاري جديد يدخل مرحلة التنفيذ', company: 'الحمد للتطوير العقاري', photo: 'مشروع تطوير عقاري', date: '04 أكتوبر 2026', img: './assets/co-real-estate.webp' },
-      { cat: 'group', title: 'مجلس الإدارة يعتمد خطة العام الجديد', company: 'مجموعة بن ربعي القابضة', photo: 'اجتماع مجلس الإدارة', date: '27 سبتمبر 2026', img: './assets/co-business-services.webp' },
-      { cat: 'jobs', title: 'برنامج تدريب للخريجين في خدمات الأعمال', company: 'تأجير السيارات', photo: 'جلسة التدريب', date: '20 سبتمبر 2026', img: './assets/co-business-services.webp' }
-    ];
-    const items = ALL
-      .filter((n) => cur === 'all' || n.cat === cur)
-      .map((n) => ({ title: n.title, company: n.company, photo: n.photo, img: n.img, date: n.date, catLabel: LABELS[n.cat] }));
-    const k = items.length;
-    const countLabel = k === 0 ? 'لا توجد أخبار' : (k === 1 ? 'خبر واحد' : (k === 2 ? 'خبران' : k + ' أخبار'));
+    const d = st.data;
+    const items = d && Array.isArray(d.items) ? d.items.map(newsCard) : [];
+    const featured = d && d.featured ? newsCard(d.featured) : null;
+    const total = d ? d.total : 0;
+    const pageSize = d ? d.pageSize : 9;
+    const pages = Math.max(1, Math.ceil(total / pageSize));
+    const page = st.page || 1;
+    const k = total;
+    const countLabel = !d ? '…' : (k === 0 ? 'لا توجد أخبار' : (k === 1 ? 'خبر واحد' : (k === 2 ? 'خبران' : (k <= 10 ? k + ' أخبار' : k + ' خبرًا'))));
+    const from = Math.max(1, Math.min(page - 2, pages - 4));
+    const pageBtns = [];
+    for (let n = from; n <= Math.min(pages, from + 4); n++) {
+      pageBtns.push({ n: n, current: n === page, other: n !== page, go: () => this.go({ page: n }) });
+    }
+    const det = st.detail;
+    const detail = det ? Object.assign(newsCard(det), {
+      showSummary: !!det.summary && det.summary !== det.title,
+      paragraphs: String(det.body || '').split(/\n{2,}/).map((t) => t.trim()).filter(Boolean).map((t) => ({ text: t }))
+    }) : Object.assign({}, EMPTY_CARD, { showSummary: false, paragraphs: [] });
     return {
       accent: accent,
       cats: CATS.map((c) => ({
@@ -214,10 +339,25 @@ class Component extends DCLogic {
         label: c.label,
         active: c.id === cur,
         inactive: c.id !== cur,
-        pick: () => this.setState({ cat: c.id })
+        pick: () => this.go({ cat: c.id, page: 1 })
       })),
       items: items,
-      countLabel: countLabel
+      countLabel: countLabel,
+      featured: featured || EMPTY_CARD,
+      hasFeatured: !!featured && page === 1,
+      showDetail: !!st.detailId && !!det,
+      showList: !st.detailId && !st.failed,
+      missing: !!st.missing,
+      loading: !!st.loading && !d && !det,
+      failed: !!st.failed,
+      retry: () => this.load(),
+      multiPage: pages > 1,
+      hasPrev: page > 1,
+      hasNext: page < pages,
+      prevPage: () => this.go({ page: Math.max(1, page - 1) }),
+      nextPage: () => this.go({ page: Math.min(pages, page + 1) }),
+      pageBtns: pageBtns,
+      detail: detail
     };
   }
 }
@@ -332,40 +472,24 @@ class Component extends DCLogic {
 </script>
 
 <script>
+// البحث والشركة: الفلترة في نظام بن ربعي (كل الأخبار لا الصفحة الظاهرة وحدها)
 (function () {
-  function apply(q) {
-    var grid = document.getElementById('news-grid');
-    var count = document.getElementById('news-count');
-    if (!grid || !count) return;
-    var v = (q || '').trim().toLowerCase();
-    var shown = 0;
-    grid.querySelectorAll('article').forEach(function (a) {
-      var hit = !v || a.textContent.toLowerCase().indexOf(v) !== -1;
-      a.style.display = hit ? '' : 'none';
-      if (hit) shown++;
-    });
-    var label = shown === 0 ? 'لا توجد نتائج' : (shown === 1 ? 'نتيجة واحدة' : (shown === 2 ? 'نتيجتان' : shown + ' نتائج'));
-    var txt = 'عدد النتائج: ' + label;
-    if (count.textContent !== txt) count.textContent = txt;
-  }
   function current() {
     var q = document.getElementById('news-q');
     var c = document.getElementById('news-co');
-    var cv = (c && c.value && c.value !== 'كل الشركات') ? c.value : '';
-    return [cv, q ? q.value : ''].join(' ').trim();
+    return { q: q ? q.value.trim().slice(0, 80) : '', company: (c && c.value && c.value !== 'كل الشركات') ? c.value : '' };
   }
+  function apply() { if (window.__binRabieNews) window.__binRabieNews.filter(current()); }
+  var t = null;
   document.addEventListener('input', function (e) {
-    if (e.target && e.target.id === 'news-q') apply(current());
+    if (e.target && e.target.id === 'news-q') { clearTimeout(t); t = setTimeout(apply, 400); }
   }, true);
   document.addEventListener('change', function (e) {
-    if (e.target && e.target.id === 'news-co') apply(current());
+    if (e.target && e.target.id === 'news-co') apply();
   }, true);
   document.addEventListener('submit', function (e) {
-    if (e.target && e.target.id === 'news-form') { e.preventDefault(); apply(current()); }
+    if (e.target && e.target.id === 'news-form') { e.preventDefault(); clearTimeout(t); apply(); }
   }, true);
-  new MutationObserver(function () {
-    if (current()) apply(current());
-  }).observe(document.body, { childList: true, subtree: true });
 })();
 </script>
 

@@ -51,6 +51,7 @@ input,select,textarea,button{font-family:inherit}
 <a href="Invest.dc.html" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">الاستثمار</a>
 <a href="Invest.dc.html#packages" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">الباقات الاستثمارية</a>
 <a href="News.dc.html" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">الأخبار</a>
+<a href="#app" style="padding: 10px 14px; border-radius: 999px; text-decoration: none; font-size: 15px; font-weight: 500; color: #D5DAE2">التطبيق</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 10px">
 <a href="#" lang="en" aria-label="English version" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 10px; border: 1px solid #3A4458; text-decoration: none; font-weight: 700; font-size: 14px; color: #F3F1EC">EN</a>
@@ -310,6 +311,7 @@ input,select,textarea,button{font-family:inherit}
 </div>
 </section>
 
+<sc-if value="{{newsVisible}}" hint-placeholder-val="{{ true }}">
 <section id="news" style="background: #F5F3EF; color: #141A24; padding: 88px 24px">
 <style>
 .ns-feature{transition:transform .22s cubic-bezier(.2,.7,.3,1), box-shadow .22s ease}
@@ -346,7 +348,7 @@ input,select,textarea,button{font-family:inherit}
 </div>
 <div class="ns-grid" style="display: grid; grid-template-columns: {{newsGridCols}}; gap: 24px; align-items: stretch">
 <sc-if value="{{hasNewsFeatured}}" hint-placeholder-val="{{ false }}">
-<a href="#" class="ns-feature" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #FFFFFF; border: 1px solid #E7E1D8; text-decoration: none; color: inherit; box-shadow: 0 18px 44px -30px rgba(20,26,36,.4)">
+<a href="{{newsFeatured.href}}" class="ns-feature" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #FFFFFF; border: 1px solid #E7E1D8; text-decoration: none; color: inherit; box-shadow: 0 18px 44px -30px rgba(20,26,36,.4)">
 <div style="position: relative; height: 330px; background: #16202E">
 <img src="{{newsFeatured.img}}" alt="{{newsFeatured.alt}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
 <div class="ns-vignette" aria-hidden="true"></div>
@@ -362,7 +364,7 @@ input,select,textarea,button{font-family:inherit}
 </sc-if>
 <div class="ns-side" style="display: flex; flex-direction: column; gap: 16px">
 <sc-for list="{{newsItems}}" as="n" hint-placeholder-count="3">
-<a href="#" class="ns-item" style="display: flex; flex-direction: column; gap: 10px; padding: 20px 22px; border-radius: 18px; background: #FFFFFF; border: 1px solid #E7E1D8; text-decoration: none; color: inherit">
+<a href="{{n.href}}" class="ns-item" style="display: flex; flex-direction: column; gap: 10px; padding: 20px 22px; border-radius: 18px; background: #FFFFFF; border: 1px solid #E7E1D8; text-decoration: none; color: inherit">
 <span style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; color: #7A8291"><span style="padding: 3px 10px; border-radius: 999px; background: #F5E4D7; color: #8E3C09; font-weight: 700">{{n.catLabel}}</span><span>{{n.date}}</span></span>
 <span class="ns-item-title" style="font-family: 'Cairo', sans-serif; font-size: 18px; font-weight: 700; line-height: 1.55; color: #141A24; transition: color .18s ease">{{n.title}}</span>
 <span style="font-size: 14.5px; line-height: 1.7; color: #4A5262">{{n.excerpt}}</span>
@@ -372,6 +374,7 @@ input,select,textarea,button{font-family:inherit}
 </div>
 </div>
 </section>
+</sc-if>
 
 <section aria-hidden="true" style="background: linear-gradient(to bottom, #F5F3EF 0%, #F5F3EF 62%, #FFFFFF 100%); padding: 0 24px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 18px; padding: 52px 0">
@@ -478,6 +481,17 @@ input,select,textarea,button{font-family:inherit}
 </div>
 </section>
 
+<section id="app" aria-labelledby="app-title" style="background: #0E131D; padding: 72px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; padding: clamp(28px, 4vw, 48px); border-radius: 28px; background: linear-gradient(135deg, #141A24 0%, #1E2635 100%); border: 1px solid #222B3B">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: {{accent}}"><span aria-hidden="true" style="width: 28px; height: 2px; background: {{accent}}"></span>تطبيق بن ربعي</p>
+<h2 id="app-title" style="margin: 0; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: clamp(26px, 3vw, 38px); line-height: 1.35">خدمات المجموعة في تطبيق واحد</h2>
+<p style="margin: 0; font-size: 17px; color: #C3CAD5">للموظفين والمناديب، وللمستثمرين وطلبات الاستثمار، وللتوظيف والزيارات. حمّل التطبيق من متجر جهازك.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://apps.apple.com/app/id6780391699" target="_blank" rel="noopener noreferrer" aria-label="حمّله من App Store — تطبيق بن ربعي" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 20px; border-radius: 14px; border: none; background: #F3F1EC; color: #10141C; text-decoration: none"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"></rect><path d="M10.5 18.5h3"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.25; text-align: right"><span style="font-size: 12px; opacity: .8">حمّله من</span><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 18px">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=sa.binrabiee.binrabiee_app" target="_blank" rel="noopener noreferrer" aria-label="احصل عليه من Google Play — تطبيق بن ربعي" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 20px; border-radius: 14px; border: none; background: #F3F1EC; color: #10141C; text-decoration: none"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17a.8.8 0 0 0 1.2.7l14-8.5a.8.8 0 0 0 0-1.4l-14-8.5A.8.8 0 0 0 6 3.5z"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.25; text-align: right"><span style="font-size: 12px; opacity: .8">احصل عليه من</span><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 18px">Google Play</span></span></a></div>
+</div>
+</section>
+
 <footer style="background: #080B12; border-top: 1px solid #1C2433; padding: 56px 24px 28px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between">
@@ -520,16 +534,41 @@ input,select,textarea,button{font-family:inherit}
 <a href="#" style="color: #A9B1BF">الشروط والأحكام</a>
 </div>
 </div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><span style="font-size: 14px; color: #A9B1BF">تطبيق بن ربعي:</span><div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="https://apps.apple.com/app/id6780391699" target="_blank" rel="noopener noreferrer" aria-label="حمّله من App Store — تطبيق بن ربعي" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 20px; border-radius: 14px; border: 1px solid #3A4458; background: transparent; color: #F3F1EC; text-decoration: none"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"></rect><path d="M10.5 18.5h3"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.25; text-align: right"><span style="font-size: 12px; opacity: .8">حمّله من</span><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 18px">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=sa.binrabiee.binrabiee_app" target="_blank" rel="noopener noreferrer" aria-label="احصل عليه من Google Play — تطبيق بن ربعي" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 20px; border-radius: 14px; border: 1px solid #3A4458; background: transparent; color: #F3F1EC; text-decoration: none"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17a.8.8 0 0 0 1.2.7l14-8.5a.8.8 0 0 0 0-1.4l-14-8.5A.8.8 0 0 0 6 3.5z"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.25; text-align: right"><span style="font-size: 12px; opacity: .8">احصل عليه من</span><span dir="ltr" style="font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 18px">Google Play</span></span></a></div></div>
 </div>
 </footer>
 
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F07A26","options":["#F07A26","#E8691F","#F59E0B","#E4572E"]},"$preview":{"width":1440,"height":10200}}'>
+// أخبار المجموعة من نظام بن ربعي (binrabiee.sa): المميَّز + أحدث الأخبار، تُنشر من صفحة «أخبار الموقع» في النظام.
+// تعذّر الجلب أو لا أخبار ⇒ يُخفى قسم الأخبار. كل النصوص تُعرض كنص (لا HTML).
+const HOME_NEWS_API = 'https://binrabiee.sa/api/public/website/news?page=1';
+const HOME_NEWS_ORIGIN = 'https://binrabiee.sa';
+const HOME_NEWS_FALLBACK_IMG = './assets/inv-skyline.webp';
+function homeNewsCard(n, featured) {
+  return {
+    key: n.id, cat: n.category, catLabel: n.categoryLabel, date: n.dateLabel, title: n.title, excerpt: n.summary,
+    img: n.image ? HOME_NEWS_ORIGIN + n.image : HOME_NEWS_FALLBACK_IMG, alt: n.imageAlt || n.title,
+    featured: !!featured, href: 'News.dc.html?id=' + encodeURIComponent(n.id)
+  };
+}
+
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { cat: 'all', newsCat: 'all', openCo: null };
+    this.state = { cat: 'all', newsCat: 'all', openCo: null, news: [] };
+  }
+  componentDidMount() {
+    fetch(HOME_NEWS_API, { headers: { Accept: 'application/json' } })
+      .then((r) => { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then((d) => {
+        const list = [];
+        if (d && d.featured) list.push(homeNewsCard(d.featured, true));
+        ((d && d.items) || []).forEach((n) => list.push(homeNewsCard(n, false)));
+        this.setState({ news: list });
+      })
+      .catch(() => this.setState({ news: [] }));
   }
   renderVals() {
     const accent = this.props.accent ?? '#F07A26';
@@ -600,31 +639,14 @@ class Component extends DCLogic {
       { id: 'all', label: 'الكل' },
       { id: 'group', label: 'أخبار المجموعة' },
       { id: 'projects', label: 'مشاريع' },
-      { id: 'partnerships', label: 'شراكات' },
+      { id: 'partners', label: 'شراكات' },
       { id: 'jobs', label: 'توظيف' }
     ];
-    const NEWS = [
-      { key: 'featured', cat: 'group', catLabel: 'أخبار المجموعة', date: '18 نوفمبر 2026',
-        title: 'مجموعة بن ربعي القابضة تفتتح مركزها اللوجستي المتكامل الجديد في جدة بمساحة 45 ألف متر مربع',
-        excerpt: 'يضم المركز مستودعات ذكية عالية الارتفاع ومنطقة فرز آلية لخدمة قطاع التجارة الإلكترونية وسلاسل الإمداد في المنطقة الغربية.',
-        img: './assets/news-logistics-center.webp', alt: 'مركز لوجستي بمستودعات ذكية', featured: true },
-      { key: 'partners', cat: 'partnerships', catLabel: 'شراكات', date: '09 نوفمبر 2026',
-        title: 'توقيع اتفاقية نقل وتوريد استراتيجية لتعزيز أسطول النقل البري بـ 60 شاحنة حديثة',
-        excerpt: 'تستهدف الاتفاقية رفع كفاءة النقل بين الموانئ والمصانع الوطنية وفق أعلى معايير السلامة والاستدامة.',
-        img: './assets/news-fleet.webp', alt: 'أسطول شاحنات على الطريق' },
-      { key: 'projects', cat: 'projects', catLabel: 'مشاريع', date: '27 أكتوبر 2026',
-        title: 'بن ربعي للمقاولات والربعي للاستشارات الهندسية تبدآن تنفيذ مجمع مستودعات ومكاتب تجارية',
-        excerpt: 'مشروع متكامل بنظام تسليم المفتاح يجمع بين التصميم الهندسي المستدام وسرعة الإنجاز.',
-        img: './assets/news-construction.webp', alt: 'موقع إنشاء مشروع' },
-      { key: 'jobs', cat: 'jobs', catLabel: 'توظيف', date: '14 أكتوبر 2026',
-        title: 'إطلاق برنامج «رواد بن ربعي» لاستقطاب وتأهيل الكفاءات الوطنية الشابة في الإدارة والهندسة',
-        excerpt: 'يستهدف البرنامج تدريب وتوظيف 75 خريجاً وخريجة في مختلف شركات المجموعة خلال العام الحالي.',
-        img: './assets/news-training.webp', alt: 'فريق عمل في جلسة تدريب' }
-    ];
+    const NEWS = (this.state && this.state.news) || [];
     const ncur = (this.state && this.state.newsCat) || 'all';
     const nfiltered = NEWS.filter((n) => ncur === 'all' || n.cat === ncur);
     const nfeatured = nfiltered.find((n) => n.featured) || nfiltered[0] || null;
-    const nside = nfiltered.filter((n) => n !== nfeatured);
+    const nside = nfiltered.filter((n) => n !== nfeatured).slice(0, 3);
     const newsCols = nfeatured ? (nside.length ? '1.5fr 1fr' : '1fr') : '1fr';
 
     return {
@@ -640,6 +662,7 @@ class Component extends DCLogic {
       hasNewsFeatured: !!nfeatured,
       newsItems: nside,
       newsGridCols: newsCols,
+      newsVisible: NEWS.length > 0,
       cats: CATS.map((c) => ({
         id: c.id,
         label: c.label,
